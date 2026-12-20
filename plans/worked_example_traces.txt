@@ -1,0 +1,55 @@
+# Label legend: "committed pred" is the single answer selected by the executor; "answer-set EM=1.0"
+# is the paper Table 1 gold-in-set caliber (`aset_em_paper` / `lw_aset`), i.e. a label in the final
+# hop's full returned label list (the [...] list above) matches gold under the protocol/alias
+# scorer. It is NOT string equality between committed pred and gold: e.g., example 1 gold "1983"
+# matches returned label "March 7, 1983" (year granularity rule) while committed pred is the full
+# date; example 6 gold "Tisch" matches returned label "Tisch School of the Arts" while committed
+# pred is "New York University". Committed-answer protocol EM and official EM are reported separately.
+Q: When did Jean Martin (Singer)'s husband die?
+gold: 1983  pred: March 7, 1983
+plan: seed='Jean Martin (Singer)' chain=['spouse', 'date_of_death']
+hop0 resolve('Jean Martin (Singer)') -> 1 vid(s)
+hop1 meet(spouse) -> 1 vid(s): ['William Black']
+hop2 meet(date_of_death) -> 1 vid(s): ['March 7, 1983']
+committed pred: 'March 7, 1983'  answer-set EM=1.0
+------------------------------------------------------------
+Q: Who is the spouse of the director of film Eden And After?
+gold: Catherine Robbe-Grillet  pred: Catherine Robbe-Grillet
+plan: seed='Eden And After' chain=['director', 'spouse']
+hop0 resolve('Eden And After') -> 1 vid(s)
+hop1 meet(director) -> 1 vid(s): ['Alain Robbe-Grillet']
+hop2 meet(spouse) -> 1 vid(s): ['Catherine Robbe-Grillet']
+committed pred: 'Catherine Robbe-Grillet'  answer-set EM=1.0
+------------------------------------------------------------
+Q: Where does the director of film Man At Bath work at?
+gold: Cahiers du cinéma  pred: Cahiers du cinéma
+plan: seed='Man At Bath' chain=['director', 'employer']
+hop0 resolve('Man At Bath') -> 1 vid(s)
+hop1 meet(director) -> 1 vid(s): ['Christophe Honoré']
+hop2 meet(employer) -> 2 vid(s): ['Cahiers du cinéma', 'Les Cahiers du Cinéma']
+committed pred: 'Cahiers du cinéma'  answer-set EM=1.0
+------------------------------------------------------------
+Q: When did Prince John Konstantinovich Of Russia's mother die?
+gold: 24 March 1927  pred: 24 March 1927
+plan: seed='Prince John Konstantinovich Of Russia' chain=['mother', 'date_of_death']
+hop0 resolve('Prince John Konstantinovich Of Russia') -> 1 vid(s)
+hop1 meet(mother) -> 2 vid(s): ['Princess Elisabeth of Saxe-Altenburg', 'Yelizaveta Mavrikievna']
+hop2 meet(date_of_death) -> 1 vid(s): ['24 March 1927']
+committed pred: '24 March 1927'  answer-set EM=1.0
+------------------------------------------------------------
+Q: Where does Huma Abedin's husband work at?
+gold: Chuck Schumer  pred: Chuck Schumer
+plan: seed='Huma Abedin' chain=['spouse', 'employer']
+hop0 resolve('Huma Abedin') -> 1 vid(s)
+hop1 meet(spouse) -> 1 vid(s): ['Anthony Weiner']
+hop2 meet(employer) -> 3 vid(s): ['Chuck Schumer', 'Congress', 'New York City Council']
+committed pred: 'Chuck Schumer'  answer-set EM=1.0
+------------------------------------------------------------
+Q: Where did Gigi Causey's husband graduate from?
+gold: Tisch  pred: New York University
+plan: seed='Gigi Causey' chain=['spouse', 'educated_at']
+hop0 resolve('Gigi Causey') -> 1 vid(s)
+hop1 meet(spouse) -> 1 vid(s): ['Andrew Bowler']
+hop2 meet(educated_at) -> 2 vid(s): ['New York University', 'Tisch School of the Arts']
+committed pred: 'New York University'  answer-set EM=1.0
+------------------------------------------------------------

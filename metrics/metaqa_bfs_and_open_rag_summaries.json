@@ -1,0 +1,615 @@
+{
+  "metaqa_test_bfs": {
+    "bfs_no_fallback": {
+      "1-hop": {
+        "n": 9947,
+        "any_hit": 0.998593,
+        "complete_recall": 0.998291,
+        "strict_set_em": 0.944305,
+        "macro_set_f1": 0.979376,
+        "micro_P": 0.931459,
+        "micro_R": 0.998139,
+        "micro_F1": 0.963647,
+        "empty": 11,
+        "mean_pred_sz": 2.0842,
+        "mean_gold_sz": 1.945
+      },
+      "2-hop": {
+        "n": 14872,
+        "any_hit": 0.998319,
+        "complete_recall": 0.998252,
+        "strict_set_em": 0.623924,
+        "macro_set_f1": 0.944777,
+        "micro_P": 0.941682,
+        "micro_R": 0.999556,
+        "micro_F1": 0.969756,
+        "empty": 18,
+        "mean_pred_sz": 6.5894,
+        "mean_gold_sz": 6.2078
+      },
+      "3-hop": {
+        "n": 14274,
+        "any_hit": 0.974429,
+        "complete_recall": 0.974359,
+        "strict_set_em": 0.519896,
+        "macro_set_f1": 0.917288,
+        "micro_P": 0.951051,
+        "micro_R": 0.98088,
+        "micro_F1": 0.965735,
+        "empty": 364,
+        "mean_pred_sz": 13.8086,
+        "mean_gold_sz": 13.3887
+      },
+      "All": {
+        "n": 39093,
+        "any_hit": 0.989666,
+        "complete_recall": 0.989538,
+        "strict_set_em": 0.66746,
+        "macro_set_f1": 0.943543,
+        "micro_P": 0.946858,
+        "micro_R": 0.987678,
+        "micro_F1": 0.966837,
+        "empty": 393,
+        "mean_pred_sz": 8.079,
+        "mean_gold_sz": 7.7451
+      }
+    },
+    "lw_with_fallback": {
+      "1-hop": {
+        "n": 9947,
+        "any_hit": 0.998995,
+        "complete_recall": 0.998693,
+        "strict_set_em": 0.944707,
+        "macro_set_f1": 0.979778,
+        "micro_P": 0.931478,
+        "micro_R": 0.998449,
+        "micro_F1": 0.963802,
+        "empty": 7,
+        "mean_pred_sz": 2.0848,
+        "mean_gold_sz": 1.945
+      },
+      "2-hop": {
+        "n": 14872,
+        "any_hit": 0.998319,
+        "complete_recall": 0.998252,
+        "strict_set_em": 0.623924,
+        "macro_set_f1": 0.944777,
+        "micro_P": 0.941682,
+        "micro_R": 0.999556,
+        "micro_F1": 0.969756,
+        "empty": 18,
+        "mean_pred_sz": 6.5894,
+        "mean_gold_sz": 6.2078
+      },
+      "3-hop": {
+        "n": 14274,
+        "any_hit": 0.995516,
+        "complete_recall": 0.995446,
+        "strict_set_em": 0.530405,
+        "macro_set_f1": 0.936905,
+        "micro_P": 0.949802,
+        "micro_R": 0.996986,
+        "micro_F1": 0.972822,
+        "empty": 44,
+        "mean_pred_sz": 14.0538,
+        "mean_gold_sz": 13.3887
+      },
+      "All": {
+        "n": 39093,
+        "any_hit": 0.997468,
+        "complete_recall": 0.99734,
+        "strict_set_em": 0.671399,
+        "macro_set_f1": 0.950808,
+        "micro_P": 0.94612,
+        "micro_R": 0.997863,
+        "micro_F1": 0.971303,
+        "empty": 69,
+        "mean_pred_sz": 8.1687,
+        "mean_gold_sz": 7.7451
+      }
+    },
+    "buckets": {
+      "bfs_no_fallback": {
+        "1": {
+          "n": 14834,
+          "any_hit": 0.993663,
+          "complete_recall": 0.993663,
+          "strict_set_em": 0.830592,
+          "macro_set_f1": 0.936021,
+          "micro_P": 0.815762,
+          "micro_R": 0.993663,
+          "micro_F1": 0.895967,
+          "empty": 85,
+          "mean_pred_sz": 1.2181,
+          "mean_gold_sz": 1.0
+        },
+        "2": {
+          "n": 5729,
+          "any_hit": 0.9904,
+          "complete_recall": 0.9904,
+          "strict_set_em": 0.737476,
+          "macro_set_f1": 0.934581,
+          "micro_P": 0.86765,
+          "micro_R": 0.9904,
+          "micro_F1": 0.92497,
+          "empty": 54,
+          "mean_pred_sz": 2.2829,
+          "mean_gold_sz": 2.0
+        },
+        "3-5": {
+          "n": 7277,
+          "any_hit": 0.990243,
+          "complete_recall": 0.989694,
+          "strict_set_em": 0.639824,
+          "macro_set_f1": 0.940253,
+          "micro_P": 0.892005,
+          "micro_R": 0.98942,
+          "micro_F1": 0.938191,
+          "empty": 70,
+          "mean_pred_sz": 4.1202,
+          "mean_gold_sz": 3.7146
+        },
+        "6-10": {
+          "n": 4041,
+          "any_hit": 0.98441,
+          "complete_recall": 0.98441,
+          "strict_set_em": 0.543677,
+          "macro_set_f1": 0.950784,
+          "micro_P": 0.931204,
+          "micro_R": 0.984655,
+          "micro_F1": 0.957184,
+          "empty": 63,
+          "mean_pred_sz": 8.0827,
+          "mean_gold_sz": 7.6439
+        },
+        ">=11": {
+          "n": 7212,
+          "any_hit": 0.983222,
+          "complete_recall": 0.983084,
+          "strict_set_em": 0.373544,
+          "macro_set_f1": 0.965397,
+          "micro_P": 0.971901,
+          "micro_R": 0.98734,
+          "micro_F1": 0.97956,
+          "empty": 121,
+          "mean_pred_sz": 30.7876,
+          "mean_gold_sz": 30.3062
+        }
+      },
+      "lw_with_fallback": {
+        "1": {
+          "n": 14834,
+          "any_hit": 0.997438,
+          "complete_recall": 0.997438,
+          "strict_set_em": 0.833221,
+          "macro_set_f1": 0.939334,
+          "micro_P": 0.815027,
+          "micro_R": 0.997438,
+          "micro_F1": 0.897053,
+          "empty": 27,
+          "mean_pred_sz": 1.2238,
+          "mean_gold_sz": 1.0
+        },
+        "2": {
+          "n": 5729,
+          "any_hit": 0.997731,
+          "complete_recall": 0.997731,
+          "strict_set_em": 0.741316,
+          "macro_set_f1": 0.941011,
+          "micro_P": 0.866389,
+          "micro_R": 0.997731,
+          "micro_F1": 0.927433,
+          "empty": 11,
+          "mean_pred_sz": 2.3032,
+          "mean_gold_sz": 2.0
+        },
+        "3-5": {
+          "n": 7277,
+          "any_hit": 0.997389,
+          "complete_recall": 0.996839,
+          "strict_set_em": 0.644222,
+          "macro_set_f1": 0.946886,
+          "micro_P": 0.890637,
+          "micro_R": 0.996929,
+          "micro_F1": 0.94079,
+          "empty": 12,
+          "mean_pred_sz": 4.1579,
+          "mean_gold_sz": 3.7146
+        },
+        "6-10": {
+          "n": 4041,
+          "any_hit": 0.996783,
+          "complete_recall": 0.996783,
+          "strict_set_em": 0.549369,
+          "macro_set_f1": 0.962564,
+          "micro_P": 0.929231,
+          "micro_R": 0.996827,
+          "micro_F1": 0.961843,
+          "empty": 9,
+          "mean_pred_sz": 8.2,
+          "mean_gold_sz": 7.6439
+        },
+        ">=11": {
+          "n": 7212,
+          "any_hit": 0.997781,
+          "complete_recall": 0.997643,
+          "strict_set_em": 0.378813,
+          "macro_set_f1": 0.979564,
+          "micro_P": 0.971366,
+          "micro_R": 0.998161,
+          "micro_F1": 0.984581,
+          "empty": 10,
+          "mean_pred_sz": 31.1421,
+          "mean_gold_sz": 30.3062
+        }
+      }
+    }
+  },
+  "oracle_chain_exact_match_rate": {
+    "1-hop": 0.998593,
+    "2-hop": 0.99731,
+    "3-hop": 0.974219
+  },
+  "bfs_no_fallback_equals_cached_lattice_no_fallback_count": 39093,
+  "lw_with_fallback_empty_counts": {
+    "1-hop": 7,
+    "2-hop": 18,
+    "3-hop": 44,
+    "All": 69
+  },
+  "metaqa_dev_rag_paired": {
+    "window": "seed neighborhood window with radius=2 and cap=60 triples (the actual context window of every row in the paper section 7.2 RAG run, verified by exact n_triples match on all 3,000 rows); cap-60 BFS window is saturated by lower-hop edges so hop=3 radius at cap=60 yields identical 3-hop metrics (RAG-fair controls below)",
+    "split": "MetaQA official dev sample (seed=88, n=1,000 per hop); RAG predictions cached from that run, LW re-executed zero-LLM on the exact same questions with the same frozen 9-shot Qwen3.7-Plus planner chains (T=0, seed 88)",
+    "note": "any_gold_in_window = at least one gold label in window triples; complete_gold_in_window = ALL gold labels of the gold set in window triples. strict_set_em (Â=A*) and macro set-F1 use identical set definitions for both arms. 3-hop fair-window controls (radius=3) use the same 1,000 dev questions and same reader prompt.",
+    "arms": {
+      "rag": {
+        "1-hop": {
+          "n": 1000,
+          "any_hit": 0.965,
+          "complete_recall": 0.951,
+          "strict_set_em": 0.883,
+          "macro_set_f1": 0.935297,
+          "micro_P": 0.884184,
+          "micro_R": 0.94236,
+          "micro_F1": 0.912345,
+          "empty": 0,
+          "mean_pred_sz": 1.96,
+          "mean_gold_sz": 1.839,
+          "any_gold_in_window_rate": 1.0,
+          "complete_gold_in_window_rate": 1.0,
+          "avg_window_triples": 51.05
+        },
+        "2-hop": {
+          "n": 1000,
+          "any_hit": 0.944,
+          "complete_recall": 0.799,
+          "strict_set_em": 0.729,
+          "macro_set_f1": 0.869089,
+          "micro_P": 0.951027,
+          "micro_R": 0.581736,
+          "micro_F1": 0.721895,
+          "empty": 31,
+          "mean_pred_sz": 3.798,
+          "mean_gold_sz": 6.209,
+          "any_gold_in_window_rate": 0.971,
+          "complete_gold_in_window_rate": 0.845,
+          "avg_window_triples": 32.47
+        },
+        "3-hop": {
+          "n": 1000,
+          "any_hit": 0.364,
+          "complete_recall": 0.061,
+          "strict_set_em": 0.057,
+          "macro_set_f1": 0.143388,
+          "micro_P": 0.35641,
+          "micro_R": 0.033211,
+          "micro_F1": 0.060761,
+          "empty": 264,
+          "mean_pred_sz": 1.17,
+          "mean_gold_sz": 12.556,
+          "any_gold_in_window_rate": 0.433,
+          "complete_gold_in_window_rate": 0.064,
+          "avg_window_triples": 59.85
+        },
+        "All_3000": {
+          "n": 3000,
+          "any_hit": 0.757667,
+          "complete_recall": 0.603667,
+          "strict_set_em": 0.556333,
+          "macro_set_f1": 0.649258,
+          "micro_P": 0.831697,
+          "micro_R": 0.279654,
+          "micro_F1": 0.418567,
+          "empty": 295,
+          "mean_pred_sz": 2.3093,
+          "mean_gold_sz": 6.868
+        }
+      },
+      "lw": {
+        "1-hop": {
+          "n": 1000,
+          "any_hit": 0.997,
+          "complete_recall": 0.997,
+          "strict_set_em": 0.949,
+          "macro_set_f1": 0.98039,
+          "micro_P": 0.956748,
+          "micro_R": 0.998369,
+          "micro_F1": 0.977115,
+          "empty": 3,
+          "mean_pred_sz": 1.919,
+          "mean_gold_sz": 1.839,
+          "any_gold_in_window_rate": 1.0,
+          "complete_gold_in_window_rate": 1.0,
+          "avg_window_triples": 51.05
+        },
+        "2-hop": {
+          "n": 1000,
+          "any_hit": 0.999,
+          "complete_recall": 0.999,
+          "strict_set_em": 0.616,
+          "macro_set_f1": 0.942263,
+          "micro_P": 0.94074,
+          "micro_R": 0.999678,
+          "micro_F1": 0.969314,
+          "empty": 0,
+          "mean_pred_sz": 6.598,
+          "mean_gold_sz": 6.209,
+          "any_gold_in_window_rate": 0.971,
+          "complete_gold_in_window_rate": 0.845,
+          "avg_window_triples": 32.47
+        },
+        "3-hop": {
+          "n": 1000,
+          "any_hit": 0.996,
+          "complete_recall": 0.996,
+          "strict_set_em": 0.55,
+          "macro_set_f1": 0.938768,
+          "micro_P": 0.949568,
+          "micro_R": 0.997212,
+          "micro_F1": 0.972807,
+          "empty": 4,
+          "mean_pred_sz": 13.186,
+          "mean_gold_sz": 12.556,
+          "any_gold_in_window_rate": 0.433,
+          "complete_gold_in_window_rate": 0.064,
+          "avg_window_triples": 59.85
+        },
+        "All_3000": {
+          "n": 3000,
+          "any_hit": 0.997333,
+          "complete_recall": 0.997333,
+          "strict_set_em": 0.705,
+          "macro_set_f1": 0.953807,
+          "micro_P": 0.947519,
+          "micro_R": 0.998059,
+          "micro_F1": 0.972132,
+          "empty": 7,
+          "mean_pred_sz": 7.2343,
+          "mean_gold_sz": 6.868
+        }
+      }
+    },
+    "coverage_conditional_breakdown": {
+      "1-hop": {
+        "complete_gold_in_window": {
+          "n": 1000,
+          "rag_strict_set_em": 0.883,
+          "rag_em_count": 883,
+          "rag_macro_set_f1": 0.935297,
+          "rag_mean_pred_size": 1.96,
+          "rag_empty_count": 0,
+          "lw_strict_set_em": 0.949,
+          "lw_em_count": 949,
+          "lw_macro_set_f1": 0.98039,
+          "mean_gold_size": 1.839
+        },
+        "incomplete_gold_in_window": {
+          "n": 0
+        }
+      },
+      "2-hop": {
+        "complete_gold_in_window": {
+          "n": 845,
+          "rag_strict_set_em": 0.862722,
+          "rag_em_count": 729,
+          "rag_macro_set_f1": 0.952395,
+          "rag_mean_pred_size": 3.0627,
+          "rag_empty_count": 4,
+          "lw_strict_set_em": 0.650888,
+          "lw_em_count": 550,
+          "lw_macro_set_f1": 0.936168,
+          "mean_gold_size": 3.013
+        },
+        "incomplete_gold_in_window": {
+          "n": 155,
+          "rag_strict_set_em": 0.0,
+          "rag_em_count": 0,
+          "rag_macro_set_f1": 0.414936,
+          "rag_mean_pred_size": 7.8065,
+          "rag_empty_count": 27,
+          "lw_strict_set_em": 0.425806,
+          "lw_em_count": 66,
+          "lw_macro_set_f1": 0.975487,
+          "mean_gold_size": 23.6323
+        }
+      },
+      "3-hop": {
+        "complete_gold_in_window": {
+          "n": 64,
+          "rag_strict_set_em": 0.890625,
+          "rag_em_count": 57,
+          "rag_macro_set_f1": 0.929688,
+          "rag_mean_pred_size": 1.0781,
+          "rag_empty_count": 2,
+          "lw_strict_set_em": 0.921875,
+          "lw_em_count": 59,
+          "lw_macro_set_f1": 0.971354,
+          "mean_gold_size": 1.0312
+        },
+        "incomplete_gold_in_window": {
+          "n": 936,
+          "rag_strict_set_em": 0.0,
+          "rag_em_count": 0,
+          "rag_macro_set_f1": 0.089624,
+          "rag_mean_pred_size": 1.1763,
+          "rag_empty_count": 262,
+          "lw_strict_set_em": 0.524573,
+          "lw_em_count": 491,
+          "lw_macro_set_f1": 0.93654,
+          "mean_gold_size": 13.344
+        }
+      }
+    },
+    "fair_window_3hop_controls": {
+      "radius3_cap60": {
+        "n": 1000,
+        "any_hit": 0.364,
+        "complete_recall": 0.061,
+        "strict_set_em": 0.057,
+        "macro_set_f1": 0.143388,
+        "micro_P": 0.35641,
+        "micro_R": 0.033211,
+        "micro_F1": 0.060761,
+        "empty": 264,
+        "mean_pred_sz": 1.17,
+        "mean_gold_sz": 12.556,
+        "window_radius": 3,
+        "window_cap": 60,
+        "avg_window_triples": 59.849,
+        "any_gold_in_window_rate": 0.433,
+        "complete_gold_in_window_rate": 0.064,
+        "complete_gold_in_window_count": 64,
+        "any_gold_in_window_count": 433
+      },
+      "radius3_cap200": {
+        "n": 1000,
+        "any_hit": 0.399,
+        "complete_recall": 0.061,
+        "strict_set_em": 0.057,
+        "macro_set_f1": 0.148322,
+        "micro_P": 0.345339,
+        "micro_R": 0.038946,
+        "micro_F1": 0.069997,
+        "empty": 209,
+        "mean_pred_sz": 1.416,
+        "mean_gold_sz": 12.556,
+        "window_radius": 3,
+        "window_cap": 200,
+        "avg_window_triples": 197.577,
+        "any_gold_in_window_rate": 0.435,
+        "complete_gold_in_window_rate": 0.064,
+        "complete_gold_in_window_count": 64,
+        "any_gold_in_window_count": 435
+      }
+    },
+    "rag_hit_at_1_field_note": "In the source run the summary field named hits@1 is computed per item as any(pred label in gold), i.e. any-hit (non-empty intersection with A*), verified equal to any-hit on 3,000/3,000 cached items.",
+    "reader_model": "Qwen3.7-Plus (same underlying model as planner), temperature 0.0, seed 88",
+    "fair_window_verification": "Both fair controls use unbalanced breadth-first neighborhood expansion with hop/radius=3 (radius 3, cap 60) and (radius 3, cap 200); recomputed window sizes and any-gold flags match all 1,000/1,000 cached rows for each control."
+  },
+  "e5_grayzone": {
+    "n": 300,
+    "note": "2Wiki stratified sample (300 questions); adversarial query-time retrieval-pool interventions. LW queries its build-time lattice (built from full corpus incl. supporting facts) and does not read the query-time pool; RAG reads the modified pool. '<abstain>' in per-question JSONL denotes the abstention string.",
+    "full_pool_reference": {
+      "rag_em_observed_in_prior_run": 0.31,
+      "latweave_em": 0.87
+    },
+    "conditions": {
+      "D1_distractor_only": {
+        "description": "all supporting paragraphs removed from retrieval pool",
+        "rag_standard": {
+          "em_count": 1,
+          "em": 0.0033,
+          "abstain_count": 297,
+          "abstain_rate": 0.99
+        },
+        "rag_strict": {
+          "em_count": 1,
+          "em": 0.0033,
+          "abstain_count": 298,
+          "abstain_rate": 0.9933
+        },
+        "latweave_em_count": 261
+      },
+      "D2_first_supporting_only": {
+        "description": "only first supporting paragraph retained (later-hop evidence missing)",
+        "rag_standard": {
+          "em_count": 7,
+          "em": 0.0233,
+          "abstain_count": 284,
+          "abstain_rate": 0.9467
+        },
+        "rag_strict": {
+          "em_count": 4,
+          "em": 0.0133,
+          "abstain_count": 292,
+          "abstain_rate": 0.9733
+        },
+        "latweave_em_count": 261
+      }
+    }
+  },
+  "musique_gold_coverage_product": {
+    "2-hop": {
+      "n": 125,
+      "per_hop_gold_title_in_top10_rate": [
+        0.848,
+        0.552
+      ],
+      "per_hop_counts": [
+        106,
+        69
+      ],
+      "product_of_per_hop_rates": 0.4681,
+      "joint_all_hop_gold_titles_in_top10_rate": 0.48,
+      "joint_count": 60,
+      "rag_em": 0.144,
+      "rag_em_count": 18
+    },
+    "3-hop": {
+      "n": 76,
+      "per_hop_gold_title_in_top10_rate": [
+        0.6447,
+        0.4868,
+        0.6974
+      ],
+      "per_hop_counts": [
+        49,
+        37,
+        53
+      ],
+      "product_of_per_hop_rates": 0.2189,
+      "joint_all_hop_gold_titles_in_top10_rate": 0.2763,
+      "joint_count": 21,
+      "rag_em": 0.1316,
+      "rag_em_count": 10
+    },
+    "4-hop": {
+      "n": 41,
+      "per_hop_gold_title_in_top10_rate": [
+        0.7317,
+        0.4634,
+        0.6829,
+        0.561
+      ],
+      "per_hop_counts": [
+        30,
+        19,
+        28,
+        23
+      ],
+      "product_of_per_hop_rates": 0.1299,
+      "joint_all_hop_gold_titles_in_top10_rate": 0.122,
+      "joint_count": 5,
+      "rag_em": 0.122,
+      "rag_em_count": 5
+    },
+    "overall": {
+      "n": 242,
+      "joint_all_gold_titles_in_top10_count": 86,
+      "joint_all_gold_titles_in_top10_rate": 0.3554,
+      "rag_em": 0.1364,
+      "rag_em_count": 33
+    },
+    "definition": "A hop's gold title is the title of paragraphs[question_decomposition[j].paragraph_support_idx]; hit iff that title appears among top-10 retr_titles (title-set caliber matching X8 Table B.1's 35.5% = 86/242; title duplicates explain the difference from exact-paragraph-index matching, which gives 71/242 = 29.3%)."
+  }
+}

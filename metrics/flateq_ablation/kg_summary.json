@@ -1,0 +1,63 @@
+{
+  "event": "Arm K: conventional KG + the same alias resolution",
+  "domain": "2Wiki production lattice (tune-pool sample)",
+  "sample_n": 1000,
+  "plans": "the same frozen plans for all arms, zero LLM",
+  "scorer": "answer-set EM (gold in answer labels), same scorer as Arm L/F",
+  "em_full_meet": 0.881,
+  "em_kg_aliased": 0.473,
+  "delta_pp": 40.800000000000004,
+  "discordant_full_only": 411,
+  "discordant_kg_only": 3,
+  "delta_95ci_pp": [
+    37.71627774013288,
+    43.88372225986713
+  ],
+  "meet_subset": {
+    "types": [
+      "compositional",
+      "inference"
+    ],
+    "n": 562,
+    "em_full": 0.8362989323843416,
+    "em_kg": 0.8416370106761566,
+    "delta_pp": -0.5338078291814985,
+    "full_only": 0,
+    "kg_only": 3,
+    "delta_95ci_pp": [
+      -1.136253834899692,
+      0.0686381765366951
+    ]
+  },
+  "note": "comparison / bridge_comparison require the compare operator (order semantics), which this arm does not implement; see em_kg=0 in per_type. Only meet_subset is cited externally, and the arm is explicitly stated not to include compare.",
+  "per_type": {
+    "bridge_comparison": {
+      "n": 225,
+      "em_full": 0.9733333333333334,
+      "em_kg": 0.0,
+      "full_only": 219,
+      "kg_only": 0
+    },
+    "comparison": {
+      "n": 213,
+      "em_full": 0.9014084507042254,
+      "em_kg": 0.0,
+      "full_only": 192,
+      "kg_only": 0
+    },
+    "compositional": {
+      "n": 425,
+      "em_full": 0.8117647058823529,
+      "em_kg": 0.8164705882352942,
+      "full_only": 0,
+      "kg_only": 2
+    },
+    "inference": {
+      "n": 137,
+      "em_full": 0.9124087591240876,
+      "em_kg": 0.9197080291970803,
+      "full_only": 0,
+      "kg_only": 1
+    }
+  }
+}

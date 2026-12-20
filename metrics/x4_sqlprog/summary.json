@@ -1,0 +1,38 @@
+{
+ "experiment": "X4 Text-to-SQL / program-aided arms on 2Wiki heldout (81vi W1/Q1)",
+ "n": 1258,
+ "date": "2026-12-17",
+ "refs": {
+  "latweave_protocol_em": 0.8267,
+  "latweave_official_em": 0.7536,
+  "flateq_ablation_strict_delta_pp": 4.9
+ },
+ "arms": {
+  "sql": {
+   "official_em": 0.4197,
+   "protocol_em": 0.6137,
+   "protocol_f1": 0.642,
+   "exec_ok": 1016,
+   "status_dist": {
+    "ok": 1016,
+    "empty": 213,
+    "sql_abort": 29
+   },
+   "mean_lat_s": 0.04
+  },
+  "prog": {
+   "official_em": 0.6606,
+   "protocol_em": 0.7067,
+   "protocol_f1": 0.7112,
+   "exec_ok": 1252,
+   "status_dist": {
+    "ok": 1252,
+    "prog_error:NameError: name 'lattice_help' is not defined": 3,
+    "prog_error:NameError: name 'death_revenue' is not defined. Did you mean: 'death_revenge'?": 1,
+    "prog_error:NameError: name 'burb_dob' is not defined. Did you mean: 'burd_dob'?": 1,
+    "prog_error:IndexError: list index out of range": 1
+   },
+   "mean_lat_s": 1.21
+  }
+ }
+}

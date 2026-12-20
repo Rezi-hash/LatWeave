@@ -1,0 +1,50 @@
+{
+ "experiment": "Controlled ablation: meet matching semantics vs. flat equality join",
+ "benchmark": "2WikiMultihopQA tune pool (dev minus the 1,258-question held-out split), first 1,000 questions",
+ "lattice": "one production lattice built once and shared by both arms (identical extracted facts)",
+ "plans": "identical frozen plans for both arms; deterministic execution; zero LLM calls",
+ "scorer": "answer-set EM under the paper's normalization (gold in returned answer labels)",
+ "n": 1000,
+ "em_full_meet": 0.881,
+ "em_flat_equality": 0.808,
+ "delta_pp": 7.3,
+ "discordant_full_only": 73,
+ "discordant_flat_only": 0,
+ "delta_95ci_pp": [
+  5.69,
+  8.91
+ ],
+ "mcnemar_chi2_continuity_corrected": 71.0,
+ "mcnemar_dof": 1,
+ "mcnemar_p": "<1e-16",
+ "per_type": {
+  "bridge_comparison": {
+   "n": 225,
+   "em_full": 0.9733333333333334,
+   "em_flat": 0.9022222222222223,
+   "full_only": 16
+  },
+  "comparison": {
+   "n": 213,
+   "em_full": 0.9014084507042254,
+   "em_flat": 0.9014084507042254,
+   "full_only": 0
+  },
+  "compositional": {
+   "n": 425,
+   "em_full": 0.8117647058823529,
+   "em_flat": 0.72,
+   "full_only": 39
+  },
+  "inference": {
+   "n": 137,
+   "em_full": 0.9124087591240876,
+   "em_flat": 0.781021897810219,
+   "full_only": 18
+  }
+ },
+ "flat_break_attribution": {
+  "hop_empty": 60,
+  "seed_unresolved": 4
+ }
+}

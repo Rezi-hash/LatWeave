@@ -1,0 +1,22 @@
+{
+ "experiment": "E4d IIRC held-out same-budget (kjhW W3/Q3 original scene), reader=qwen-default",
+ "n": 130,
+ "n_none": 35,
+ "n_answerable": 95,
+ "armA_standard_rag": {
+  "leak": "3/35 = 0.0857",
+  "coverage": "6/95 = 0.0632",
+  "em": "3/95 = 0.0316",
+  "correct_anchored": "1/3"
+ },
+ "armB_strict_abstain_prompt": {
+  "leak": "2/35 = 0.0571",
+  "coverage": "3/95 = 0.0316",
+  "em": "1/95 = 0.0105",
+  "correct_anchored": "0/1"
+ },
+ "latweave_reference": "leak 1/35=0.0286, non-sentinel coverage 2/95=0.0211, answerable EM 1/95=0.0105 (paper Table 7 harness: Table 7 Resolved 25.3% = 24/95 includes 22 sentinel hits; per-question rows in metrics/e4d_iirc_heldout_latweave_perq.jsonl)",
+ "retrieval": "MiniLM cosine top-5 over all IIRC dev paragraphs (question-blind)",
+ "reader": "qwen-default, temp 0.0, seed 88",
+ "perq": "e4d_iirc_heldout_qwen-default_perq_1797593758.jsonl"
+}

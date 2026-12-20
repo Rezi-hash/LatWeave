@@ -1,0 +1,1000 @@
+{"qid": "8813f87c0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Małgorzata Braunek", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Małgorzata Braunek", "ans_kg": "Małgorzata Braunek"}
+{"qid": "61a46987092f11ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "The Mask Of Fu Manchu", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Mask Of Fu Manchu", "ans_kg": ""}
+{"qid": "e2a3bf2a0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "12 June 1516", "em_full": 1.0, "em_kg": 1.0, "ans_full": "12 June 1516", "ans_kg": "12 June 1516"}
+{"qid": "0cd3bdea0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Myanmar Motion Picture Academy Awards", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Myanmar Motion Picture Academy Awards", "ans_kg": "Myanmar Motion Picture Academy Awards"}
+{"qid": "f9dcb4a60bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Missoula, Montana", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Missoula, Montana", "ans_kg": "Missoula, Montana"}
+{"qid": "8981e1ce0bb011ebab90acde48001122", "qtype": "inference", "gold": "Charles Armand René de La Trémoille", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Charles Armand René de La Trémoille", "ans_kg": "Charles Armand René de La Trémoille"}
+{"qid": "019bed300bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Galați", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Galați", "ans_kg": "Galați"}
+{"qid": "a7b9672009c311ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "298f23b8088a11ebbd6eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "El Extraño Viaje", "em_full": 1.0, "em_kg": 0.0, "ans_full": "El Extraño Viaje", "ans_kg": ""}
+{"qid": "2ec440560bb011ebab90acde48001122", "qtype": "inference", "gold": "Ptolemy IX Lathyros", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "645c9a5a08c311ebbd8dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Once A Gentleman", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Once A Gentleman", "ans_kg": ""}
+{"qid": "5bec3cd408a711ebbd7fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Trial Of Joan Of Arc", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Trial Of Joan Of Arc", "ans_kg": ""}
+{"qid": "464cfa460bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Brooklyn", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Brooklyn", "ans_kg": "Brooklyn"}
+{"qid": "c05e16a40bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "stroke", "em_full": 1.0, "em_kg": 1.0, "ans_full": "stroke", "ans_kg": "stroke"}
+{"qid": "2935f1640bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Nice", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Nice", "ans_kg": "Nice"}
+{"qid": "ada1b358085211ebbd58ac1f6bf848b6", "qtype": "comparison", "gold": "Fleetwood Sheppard", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Fleetwood Sheppard", "ans_kg": ""}
+{"qid": "1d890623088711ebbd6dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Tangled Destinies", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Tangled Destinies", "ans_kg": ""}
+{"qid": "d8c36503097411ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "Moment Of Danger", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Moment Of Danger", "ans_kg": ""}
+{"qid": "2207e9060bda11eba7f7acde48001122", "qtype": "compositional", "gold": "United States", "em_full": 1.0, "em_kg": 1.0, "ans_full": "United States", "ans_kg": "United States"}
+{"qid": "7abc1e3008d511ebbd98ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Machine To Kill Bad People", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Machine To Kill Bad People", "ans_kg": ""}
+{"qid": "ae331827088b11ebbd6fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Heads I Win, Tails You Lose", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Heads I Win, Tails You Lose", "ans_kg": ""}
+{"qid": "2002bf0c0bb011ebab90acde48001122", "qtype": "inference", "gold": "Rupert", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Rupert III of the Palatinate", "ans_kg": "Rupert III of the Palatinate"}
+{"qid": "c531e7560baf11ebab90acde48001122", "qtype": "inference", "gold": "Marie Leszczyńska", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Marie Leszczyńska", "ans_kg": "Marie Leszczyńska"}
+{"qid": "4d982dc308c111ebbd8bac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Condemned Women", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Condemned Women", "ans_kg": ""}
+{"qid": "6ebe05740bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Hilandar", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Mount Athos", "ans_kg": "Mount Athos"}
+{"qid": "a0065fe9085f11ebbd5dac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "7c490349090311ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "Placer Sangriento", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Placer Sangriento", "ans_kg": ""}
+{"qid": "1a114c5e088f11ebbd71ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Bhoomiyude Avakashikal", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Bhoomiyude Avakashikal", "ans_kg": ""}
+{"qid": "7a1d9d7c0bb011ebab90acde48001122", "qtype": "inference", "gold": "Pompey", "em_full": 0.0, "em_kg": 1.0, "ans_full": "Antiochus IV", "ans_kg": "Antiochus IV"}
+{"qid": "0bedb7e80bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "tuberculosis", "em_full": 1.0, "em_kg": 1.0, "ans_full": "extrapulmonary tuberculosis", "ans_kg": "extrapulmonary tuberculosis"}
+{"qid": "9980b1ed089d11ebbd78ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "c19b72520bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Xi'an", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Shaanxi", "ans_kg": "Shaanxi"}
+{"qid": "3a84baaf088311ebbd6dac1f6bf848b6", "qtype": "comparison", "gold": "Madame Pasca", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Madame Pasca", "ans_kg": ""}
+{"qid": "633132f008b711ebbd88ac1f6bf848b6", "qtype": "comparison", "gold": "D'Arcy Coulson", "em_full": 1.0, "em_kg": 0.0, "ans_full": "D'Arcy Coulson", "ans_kg": ""}
+{"qid": "9aee006a09c211ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "b3110a5e0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "German", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Kingdom of Württemberg", "ans_kg": "Kingdom of Württemberg"}
+{"qid": "3705552a0bb011ebab90acde48001122", "qtype": "inference", "gold": "Louis-Alexandre Berthier", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Louis-Alexandre Berthier", "ans_kg": "Louis-Alexandre Berthier"}
+{"qid": "07e964920bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Pavia", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "f7c4fdf2087611ebbd67ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "A Quiet Place In The Country", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Quiet Place In The Country", "ans_kg": ""}
+{"qid": "db19bf4c086e11ebbd62ac1f6bf848b6", "qtype": "comparison", "gold": "John Beach", "em_full": 1.0, "em_kg": 0.0, "ans_full": "John Beach", "ans_kg": ""}
+{"qid": "9e6d7bdc08a111ebbd79ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Charlie Chan In Honolulu", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Charlie Chan In Honolulu", "ans_kg": ""}
+{"qid": "c3c94d0a0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Víctor Bó", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Armando Bó", "ans_kg": "Armando Bó"}
+{"qid": "96fb4aee0baf11ebab90acde48001122", "qtype": "inference", "gold": "Urraca of Castile", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Urraca of Castile", "ans_kg": "Urraca of Castile"}
+{"qid": "e618b2c608c911ebbd92ac1f6bf848b6", "qtype": "comparison", "gold": "Giuseppe Cesari", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "d71f453b085811ebbd5bac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "f7eb7e31088c11ebbd70ac1f6bf848b6", "qtype": "comparison", "gold": "Aryeh Ben-Eliezer", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Aryeh Ben-Eliezer", "ans_kg": ""}
+{"qid": "27e835ee0bb011ebab90acde48001122", "qtype": "inference", "gold": "Sir Arthur Gore, 2nd Baronet", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Sir Arthur Gore, 2nd Baronet", "ans_kg": "Sir Arthur Gore, 2nd Baronet"}
+{"qid": "3f635554096511ebbdafac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "b69ad95c08ad11ebbd83ac1f6bf848b6", "qtype": "comparison", "gold": "Heroes Of The Street", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Heroes Of The Street", "ans_kg": ""}
+{"qid": "931a85420bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "London", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Grosvenor Square, London", "ans_kg": "Grosvenor Square, London"}
+{"qid": "0bbded440bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Pakistan", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Australia", "ans_kg": "Australia"}
+{"qid": "258867240bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Winnipeg, Manitoba", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Winnipeg, Manitoba", "ans_kg": "Winnipeg, Manitoba"}
+{"qid": "3cbd107e0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Fukuoka", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Fukuoka", "ans_kg": "Fukuoka"}
+{"qid": "5e8240ea0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Roma", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Roma", "ans_kg": "Roma"}
+{"qid": "6638110e0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Moscow, USSR", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Moscow", "ans_kg": "Moscow"}
+{"qid": "7de9188c088b11ebbd6fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Toen 'T Licht Verdween", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Toen 'T Licht Verdween", "ans_kg": ""}
+{"qid": "3972d2b60baf11ebab90acde48001122", "qtype": "inference", "gold": "Jeanne d'Albret", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Agnes of Poitou", "ans_kg": "Agnes of Poitou"}
+{"qid": "a8cbc4c40bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "New York", "em_full": 1.0, "em_kg": 1.0, "ans_full": "New York", "ans_kg": "New York"}
+{"qid": "32e50df00bb011ebab90acde48001122", "qtype": "inference", "gold": "Louis II", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Henry I of Lotharingia", "ans_kg": "Henry I of Lotharingia"}
+{"qid": "deb907f80bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Bohemia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Bohemia", "ans_kg": "Bohemia"}
+{"qid": "b81fbe620bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Gura Humorului", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Gura Humorului", "ans_kg": "Gura Humorului"}
+{"qid": "3717c0600bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Meran", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Meran", "ans_kg": "Meran"}
+{"qid": "0f1ac1a00bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Grammy", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Grammy", "ans_kg": "Grammy"}
+{"qid": "f420d4a008a311ebbd7cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Dodging The Dole", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Dodging The Dole", "ans_kg": ""}
+{"qid": "6638a0f0084e11ebbd56ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "07388c7c0bb011ebab90acde48001122", "qtype": "inference", "gold": "Peter I", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Peter I", "ans_kg": "Peter I"}
+{"qid": "83ff07cd096711ebbdafac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "7a57c5d2089111ebbd73ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "42f6d3b208b911ebbd88ac1f6bf848b6", "qtype": "comparison", "gold": "Gene Watson", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Gene Watson", "ans_kg": ""}
+{"qid": "f1ff478c089011ebbd72ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "424d56700bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Ostrogothic Kingdom", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Ostrogoths", "ans_kg": "Ostrogoths"}
+{"qid": "ac786909087411ebbd67ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "29427eea0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Liverpool", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Liverpool", "ans_kg": "Liverpool"}
+{"qid": "d370f0b0085711ebbd5aac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Captain Kidd And The Slave Girl", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Captain Kidd And The Slave Girl", "ans_kg": ""}
+{"qid": "a9f9985a09a211ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "Go Ahead And Break My Heart", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Go Ahead And Break My Heart", "ans_kg": ""}
+{"qid": "bc633e2c0baf11ebab90acde48001122", "qtype": "inference", "gold": "Louis, Grand Dauphin", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Louis, Grand Dauphin", "ans_kg": "Louis, Grand Dauphin"}
+{"qid": "3647118c0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Madrid", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Madrid", "ans_kg": "Madrid"}
+{"qid": "d6074911090011ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "She Wore A Yellow Ribbon", "em_full": 1.0, "em_kg": 0.0, "ans_full": "She Wore A Yellow Ribbon", "ans_kg": ""}
+{"qid": "ea1fc06c0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "United Nations", "em_full": 0.0, "em_kg": 1.0, "ans_full": "Chairman of the Board of International Institute for Democracy and Electoral Assistance", "ans_kg": "Chairman of the Board of International Institute for Democracy and Electoral Assistance"}
+{"qid": "00c75ffc0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Paris", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Alexandria", "ans_kg": "Alexandria"}
+{"qid": "94198d580bb011ebab90acde48001122", "qtype": "inference", "gold": "Mathilde of Bourbon", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Mathilde of Bourbon", "ans_kg": "Mathilde of Bourbon"}
+{"qid": "71d8e20e0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "London", "em_full": 1.0, "em_kg": 1.0, "ans_full": "London", "ans_kg": "London"}
+{"qid": "0323cdea090d11ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "Emmy Of Stork'S Nest", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Emmy Of Stork'S Nest", "ans_kg": ""}
+{"qid": "f7c153ce092e11ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Celine: Through The Eyes Of The World", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Celine: Through The Eyes Of The World", "ans_kg": ""}
+{"qid": "0f44750808e411ebbda4ac1f6bf848b6", "qtype": "comparison", "gold": "Lee Mantle", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Lee Mantle", "ans_kg": ""}
+{"qid": "e701105e0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Königsberg", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "b5e9ef2c0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Homs", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Homs", "ans_kg": "Homs"}
+{"qid": "48c8f7f80bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Alain Poiré", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Alain Poiré", "ans_kg": "Alain Poiré"}
+{"qid": "aa0370860bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Naha, Okinawa", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Naha, Okinawa", "ans_kg": "Naha, Okinawa"}
+{"qid": "d13381ae08da11ebbd9cac1f6bf848b6", "qtype": "comparison", "gold": "Viktoriya Zeynep Güneş", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Viktoriya Zeynep Güneş", "ans_kg": ""}
+{"qid": "2294ccfc0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "August 8, 1975", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "c2ccbd23087811ebbd67ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "cf06000e094611ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Les Résultats Du Féminisme", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Les Résultats Du Féminisme", "ans_kg": ""}
+{"qid": "844fe30c0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Florence", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Florence", "ans_kg": "Florence"}
+{"qid": "c32ac4ca0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Helsingfors", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Grand Duchy of Finland", "ans_kg": "Grand Duchy of Finland"}
+{"qid": "6021e2d80bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Dutch", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Dutch", "ans_kg": "Dutch"}
+{"qid": "8eaa7497095c11ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Kids Of The Round Table", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Kids Of The Round Table", "ans_kg": ""}
+{"qid": "4b1b91720bde11eba7f7acde48001122", "qtype": "compositional", "gold": "India", "em_full": 1.0, "em_kg": 1.0, "ans_full": "India", "ans_kg": "India"}
+{"qid": "5bf96996085111ebbd58ac1f6bf848b6", "qtype": "comparison", "gold": "Xenoa", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Xenoa", "ans_kg": ""}
+{"qid": "0458640a0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "leukemia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "acute leukemia", "ans_kg": "acute leukemia"}
+{"qid": "94dd39d80bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Herstal", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Herstal", "ans_kg": "Herstal"}
+{"qid": "abc68a180bd911eba7f7acde48001122", "qtype": "compositional", "gold": "22 January 1794", "em_full": 1.0, "em_kg": 1.0, "ans_full": "22 January 1794", "ans_kg": "22 January 1794"}
+{"qid": "363279db08d011ebbd95ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "It'S A Joke, Son!", "em_full": 1.0, "em_kg": 0.0, "ans_full": "It'S A Joke, Son!", "ans_kg": ""}
+{"qid": "bbccb00a08c211ebbd8cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "5c77f7ed08ac11ebbd82ac1f6bf848b6", "qtype": "comparison", "gold": "Sabawoon Rehabilitation Centre", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "b4e780a5088f11ebbd72ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "97ce0ec00baf11ebab90acde48001122", "qtype": "inference", "gold": "Stanisław Leszczyński", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Stanisław Leszczyński", "ans_kg": "Stanisław Leszczyński"}
+{"qid": "69a7e9ca08e011ebbda1ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Leave It To Henry", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Leave It To Henry", "ans_kg": ""}
+{"qid": "04a544a40bde11eba7f7acde48001122", "qtype": "compositional", "gold": "3 August 979", "em_full": 1.0, "em_kg": 1.0, "ans_full": "3 August 979", "ans_kg": "3 August 979"}
+{"qid": "4f49c369098d11ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "a982212e08a311ebbd7bac1f6bf848b6", "qtype": "comparison", "gold": "Ulti Ganga", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Ulti Ganga", "ans_kg": ""}
+{"qid": "c30b9f8108b211ebbd85ac1f6bf848b6", "qtype": "comparison", "gold": "Charlotte Spurkeland", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Charlotte Spurkeland", "ans_kg": ""}
+{"qid": "a08505d20bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Aldo Parisot", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Aldo Parisot", "ans_kg": "Aldo Parisot"}
+{"qid": "982f8e440bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "1886", "em_full": 1.0, "em_kg": 1.0, "ans_full": "1886", "ans_kg": "1886"}
+{"qid": "5142f59e0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Nevele", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Nevele", "ans_kg": "Nevele"}
+{"qid": "041581680bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Manchester", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Manchester", "ans_kg": "Manchester"}
+{"qid": "ad43c9300bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Tantallon Castle", "em_full": 1.0, "em_kg": 1.0, "ans_full": "East Lothian", "ans_kg": "East Lothian"}
+{"qid": "5839dbac0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "American", "em_full": 1.0, "em_kg": 1.0, "ans_full": "American", "ans_kg": "American"}
+{"qid": "22d296de0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Sochi", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "ae85fcce089411ebbd75ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Trainer And Temptress", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Trainer And Temptress", "ans_kg": ""}
+{"qid": "c01a2fa8087111ebbd63ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Adam'S Rib", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Adam'S Rib", "ans_kg": ""}
+{"qid": "9c3ff1040bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "French", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "dc6985ea096211ebbdafac1f6bf848b6", "qtype": "comparison", "gold": "Noerr", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Noerr", "ans_kg": ""}
+{"qid": "f491b33e0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Jean Hersholt Humanitarian Award", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Academy Award", "ans_kg": "Academy Award"}
+{"qid": "1a2188840bb011ebab90acde48001122", "qtype": "inference", "gold": "Princess Augusta of Schwarzburg-Sondershausen", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Countess Princess Augusta of Schwarzburg-Sondershausen", "ans_kg": "Countess Princess Augusta of Schwarzburg-Sondershausen"}
+{"qid": "d1fd9cbe0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Cahiers du cinéma", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Cahiers du cinéma", "ans_kg": "Cahiers du cinéma"}
+{"qid": "909aa544086411ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Figaro-Ci, Figaro-Là", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Figaro-Ci, Figaro-Là", "ans_kg": ""}
+{"qid": "47806bc308c411ebbd8eac1f6bf848b6", "qtype": "comparison", "gold": "Farber'S Nerve", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Farber'S Nerve", "ans_kg": ""}
+{"qid": "f6e2b9280bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "China", "em_full": 1.0, "em_kg": 1.0, "ans_full": "China", "ans_kg": "China"}
+{"qid": "ce5bfc90086c11ebbd61ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "e6688a7e0baf11ebab90acde48001122", "qtype": "inference", "gold": "Charles I of Naples", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Charles I of Sicily", "ans_kg": "Charles I of Sicily"}
+{"qid": "3e3cd62a086211ebbd5dac1f6bf848b6", "qtype": "comparison", "gold": "Holm Jølsen", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Holm Jølsen", "ans_kg": ""}
+{"qid": "9b2ccd4e088b11ebbd6fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Crime Doctor'S Courage", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Crime Doctor'S Courage", "ans_kg": ""}
+{"qid": "49ec1ade0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Argentina", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Argentina", "ans_kg": "Argentina"}
+{"qid": "beda709d090e11ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "My Wife'S Lodger", "em_full": 1.0, "em_kg": 0.0, "ans_full": "My Wife'S Lodger", "ans_kg": ""}
+{"qid": "7d94382208d011ebbd95ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 0.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "e4e02a240bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Jacques Cousteau", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Jacques Cousteau", "ans_kg": "Jacques Cousteau"}
+{"qid": "49a5c36b086111ebbd5dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Knights Of The Range", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Knights Of The Range", "ans_kg": ""}
+{"qid": "fa58491e084b11ebbd56ac1f6bf848b6", "qtype": "comparison", "gold": "Narcís Ventalló", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Narcís Ventalló", "ans_kg": ""}
+{"qid": "8f8aaf0b088711ebbd6dac1f6bf848b6", "qtype": "comparison", "gold": "Aneta Hladíková", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Aneta Hladíková", "ans_kg": ""}
+{"qid": "c9b515020bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Thessaloniki", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Thessaloniki", "ans_kg": "Thessaloniki"}
+{"qid": "2b7db0200bde11eba7f7acde48001122", "qtype": "compositional", "gold": "University of Paris", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Collège de Navarre", "ans_kg": "Collège de Navarre"}
+{"qid": "437f3b9a0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Hackney", "em_full": 1.0, "em_kg": 1.0, "ans_full": "England", "ans_kg": "England"}
+{"qid": "37c6703a0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "1969", "em_full": 1.0, "em_kg": 1.0, "ans_full": "December 1969", "ans_kg": "December 1969"}
+{"qid": "e7f8e98808a311ebbd7cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "A Couch In New York", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Couch In New York", "ans_kg": ""}
+{"qid": "618527ff089911ebbd77ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Constant Woman", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Constant Woman", "ans_kg": ""}
+{"qid": "86b7e74808e211ebbda4ac1f6bf848b6", "qtype": "comparison", "gold": "Dis-Moi Qui Tuer", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Dis-Moi Qui Tuer", "ans_kg": ""}
+{"qid": "68cb7bc00bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Huahine", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "74207b920bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Brighton", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Brighton", "ans_kg": "Brighton"}
+{"qid": "00c727580bde11eba7f7acde48001122", "qtype": "compositional", "gold": "10 May 1912", "em_full": 1.0, "em_kg": 1.0, "ans_full": "10 May 1912", "ans_kg": "10 May 1912"}
+{"qid": "4e84cd2d08bb11ebbd88ac1f6bf848b6", "qtype": "comparison", "gold": "Helly Shah", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Helly Shah", "ans_kg": ""}
+{"qid": "c21fb3ab08a711ebbd7fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Guns And Guitars", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Guns And Guitars", "ans_kg": ""}
+{"qid": "77f41ab20bb011ebab90acde48001122", "qtype": "inference", "gold": "John de Vere, 15th Earl of Oxford", "em_full": 1.0, "em_kg": 1.0, "ans_full": "John de Vere, 15th Earl of Oxford", "ans_kg": "John de Vere, 15th Earl of Oxford"}
+{"qid": "b1b78c480bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Kreuzlingen", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Kreuzlingen", "ans_kg": "Kreuzlingen"}
+{"qid": "09762e08087311ebbd66ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Bulldog Drummond'S Revenge", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Bulldog Drummond'S Revenge", "ans_kg": ""}
+{"qid": "f1145dc6084f11ebbd56ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Monster A Go-Go", "em_full": 0.0, "em_kg": 0.0, "ans_full": "The Gamecock (Film)", "ans_kg": ""}
+{"qid": "3c68e44c0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Florence", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Parma", "ans_kg": "Parma"}
+{"qid": "027970120bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Århus", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Århus", "ans_kg": "Århus"}
+{"qid": "eebc066c08c411ebbd8eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "20ddd33208ca11ebbd92ac1f6bf848b6", "qtype": "comparison", "gold": "Wiesław Perszke", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Wiesław Perszke", "ans_kg": ""}
+{"qid": "26b866e6085c11ebbd5cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Ride Lonesome", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Ride Lonesome", "ans_kg": ""}
+{"qid": "ece1bdae0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "British", "em_full": 1.0, "em_kg": 1.0, "ans_full": "British", "ans_kg": "British"}
+{"qid": "0a630db408c211ebbd8bac1f6bf848b6", "qtype": "bridge_comparison", "gold": "A Mother'S Secret", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Mother'S Secret", "ans_kg": ""}
+{"qid": "6e5e9de109af11ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "1990-Sick (Get 'Em All)", "em_full": 1.0, "em_kg": 0.0, "ans_full": "1990-Sick (Get 'Em All)", "ans_kg": ""}
+{"qid": "2fd031c00bde11eba7f7acde48001122", "qtype": "compositional", "gold": "State University of New York at Purchase", "em_full": 1.0, "em_kg": 1.0, "ans_full": "State University of New York at Purchase", "ans_kg": "State University of New York at Purchase"}
+{"qid": "09b7d46a0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "2 September 1770", "em_full": 1.0, "em_kg": 1.0, "ans_full": "2 September 1770", "ans_kg": "2 September 1770"}
+{"qid": "c5601df108a411ebbd7dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Bountiful Summer", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Bountiful Summer", "ans_kg": ""}
+{"qid": "61d1f6900bde11eba7f7acde48001122", "qtype": "compositional", "gold": "1080", "em_full": 1.0, "em_kg": 1.0, "ans_full": "c. 1080", "ans_kg": "c. 1080"}
+{"qid": "c3c76b780bd911eba7f7acde48001122", "qtype": "compositional", "gold": "30 June 1963", "em_full": 1.0, "em_kg": 1.0, "ans_full": "30 June 1963", "ans_kg": "30 June 1963"}
+{"qid": "2e13ff240bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Wales", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "c40d35580bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Rosario", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Rosario, Santa Fe Province", "ans_kg": "Rosario, Santa Fe Province"}
+{"qid": "2cf578340bde11eba7f7acde48001122", "qtype": "compositional", "gold": "1701", "em_full": 1.0, "em_kg": 1.0, "ans_full": "1701", "ans_kg": "1701"}
+{"qid": "79675c6e0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "German", "em_full": 1.0, "em_kg": 1.0, "ans_full": "German", "ans_kg": "German"}
+{"qid": "30885e540bb011ebab90acde48001122", "qtype": "inference", "gold": "Franz Joseph I", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Franz Joseph I", "ans_kg": "Franz Joseph I"}
+{"qid": "6e4854a00bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Amman", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "421b26d80bb011ebab90acde48001122", "qtype": "inference", "gold": "Princess Maria Immaculata of Bourbon-Two Sicilies", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Princess Maria Immaculata of Bourbon-Two Sicilies", "ans_kg": "Princess Maria Immaculata of Bourbon-Two Sicilies"}
+{"qid": "140fbeda08c611ebbd90ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Two For Tonight", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Two For Tonight", "ans_kg": ""}
+{"qid": "43eb7b380bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Belfast", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Belfast", "ans_kg": "Belfast"}
+{"qid": "e5d895ee0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Tamil", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "286321f00bb011ebab90acde48001122", "qtype": "inference", "gold": "Íñigo Vélez de Guevara, 7th Count of Oñate", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Iñigo Vélez de Guevara", "ans_kg": "Iñigo Vélez de Guevara"}
+{"qid": "5d000d7908be11ebbd8aac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Jeedar", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Jeedar", "ans_kg": ""}
+{"qid": "5e60d12e0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Jerez de la Frontera", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Jerez de la Frontera", "ans_kg": "Jerez de la Frontera"}
+{"qid": "5eff3f9a0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Nanjing", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Beiping", "ans_kg": "Beiping"}
+{"qid": "27987581093611ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Niyoti", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Niyoti", "ans_kg": ""}
+{"qid": "87154f1e0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Polish–Lithuanian Commonwealth", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Polish–Lithuanian Commonwealth", "ans_kg": "Polish–Lithuanian Commonwealth"}
+{"qid": "a6d861000bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Maurya dynasty", "em_full": 1.0, "em_kg": 1.0, "ans_full": "India", "ans_kg": "India"}
+{"qid": "5d8037920bb011ebab90acde48001122", "qtype": "inference", "gold": "Yi Jiang", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Queen Yi Jiang", "ans_kg": "Queen Yi Jiang"}
+{"qid": "6e5f2a2e085d11ebbd5cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Hidden One", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Hidden One", "ans_kg": ""}
+{"qid": "1d4139960bde11eba7f7acde48001122", "qtype": "compositional", "gold": "New Brunswick, New Jersey", "em_full": 1.0, "em_kg": 1.0, "ans_full": "New Brunswick, New Jersey", "ans_kg": "New Brunswick, New Jersey"}
+{"qid": "eec16bb008c011ebbd8aac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Great Flamarion", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Great Flamarion", "ans_kg": ""}
+{"qid": "4039b1be08d511ebbd98ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "8ba63ce8098f11ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "5a5718140bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Bombay", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Mumbai", "ans_kg": "Mumbai"}
+{"qid": "ce4f63cc0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "National Film School in Łódź", "em_full": 1.0, "em_kg": 1.0, "ans_full": "National Film School in Łódź", "ans_kg": "National Film School in Łódź"}
+{"qid": "671322a00bde11eba7f7acde48001122", "qtype": "compositional", "gold": "London", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "231d667c0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Swedish", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Sweden", "ans_kg": "Sweden"}
+{"qid": "9f62be2008ac11ebbd83ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "c9eb430908c311ebbd8dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Befikre", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Befikre", "ans_kg": ""}
+{"qid": "39ca32a80bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "15 November 1784", "em_full": 1.0, "em_kg": 1.0, "ans_full": "10 December 1969", "ans_kg": "10 December 1969"}
+{"qid": "a02009fa085c11ebbd5cac1f6bf848b6", "qtype": "comparison", "gold": "Toolbox Murders", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Toolbox Murders", "ans_kg": ""}
+{"qid": "047992200bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Hollywood", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Hollywood", "ans_kg": "Hollywood"}
+{"qid": "a5f0b646088b11ebbd6fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Crook'S Tour", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Crook'S Tour", "ans_kg": ""}
+{"qid": "befbd60c0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Harvard", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Harvard University", "ans_kg": "Harvard University"}
+{"qid": "4c070b620bb011ebab90acde48001122", "qtype": "inference", "gold": "Queen Sofía of Spain", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Queen Sofía of Spain", "ans_kg": "Queen Sofía of Spain"}
+{"qid": "18d4a1f8085611ebbd59ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "43208df60bde11eba7f7acde48001122", "qtype": "compositional", "gold": "French", "em_full": 1.0, "em_kg": 1.0, "ans_full": "France", "ans_kg": "France"}
+{"qid": "987e4ee80baf11ebab90acde48001122", "qtype": "inference", "gold": "Ndvungunye", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Ndvungunye", "ans_kg": "Ndvungunye"}
+{"qid": "cfb486e208b311ebbd86ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Mister Scarface", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Mister Scarface", "ans_kg": ""}
+{"qid": "44e72de60bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Reykjavík", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Reykjavík", "ans_kg": "Reykjavík"}
+{"qid": "2ec36c440bb011ebab90acde48001122", "qtype": "inference", "gold": "Thomas de Beauchamp", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Thomas de Beauchamp, 11th Earl of Warwick", "ans_kg": "Thomas de Beauchamp, 11th Earl of Warwick"}
+{"qid": "b035afca0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "María Barranco", "em_full": 1.0, "em_kg": 1.0, "ans_full": "María Barranco", "ans_kg": "María Barranco"}
+{"qid": "0856e5d4085b11ebbd5cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Return Of The Hero", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Return Of The Hero", "ans_kg": ""}
+{"qid": "051f62de0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Osterholz", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Osterholz", "ans_kg": "Osterholz"}
+{"qid": "1734c9b60baf11ebab90acde48001122", "qtype": "inference", "gold": "Agrippina the Elder", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Agrippina the Elder", "ans_kg": "Agrippina the Elder"}
+{"qid": "9893834c092711ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Kull The Conqueror", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Kull The Conqueror", "ans_kg": ""}
+{"qid": "0a71ec9f08e511ebbda4ac1f6bf848b6", "qtype": "comparison", "gold": "James B. Harris", "em_full": 1.0, "em_kg": 0.0, "ans_full": "James B. Harris", "ans_kg": ""}
+{"qid": "1187c9080bde11eba7f7acde48001122", "qtype": "compositional", "gold": "October 27, 1893", "em_full": 1.0, "em_kg": 1.0, "ans_full": "October 27, 1893", "ans_kg": "October 27, 1893"}
+{"qid": "7de481100baf11ebab90acde48001122", "qtype": "inference", "gold": "Lady Frances Manners", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Lady Frances Manners", "ans_kg": "Lady Frances Manners"}
+{"qid": "e95acdbc085f11ebbd5dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The King Is The Best Mayor", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The King Is The Best Mayor", "ans_kg": ""}
+{"qid": "6e9a0d6a08eb11ebbda7ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "aa9aee6908f011ebbda8ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "be0a16240baf11ebab90acde48001122", "qtype": "inference", "gold": "Princess Mary of Great Britain", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Princess Mary of Great Britain", "ans_kg": "Princess Mary of Great Britain"}
+{"qid": "2b81511c0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Washington", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Washington", "ans_kg": "Washington"}
+{"qid": "e1228e9f08ca11ebbd92ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "A Little Sister Of Everybody", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Little Sister Of Everybody", "ans_kg": ""}
+{"qid": "e3385f6c084b11ebbd56ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Woman In The Fifth", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Woman In The Fifth", "ans_kg": ""}
+{"qid": "b677b1f8089611ebbd76ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Happy As The Grass Was Green", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Happy As The Grass Was Green", "ans_kg": ""}
+{"qid": "772c5c660bb011ebab90acde48001122", "qtype": "inference", "gold": "Catherine of Braganza", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Catherine of Braganza", "ans_kg": "Catherine of Braganza"}
+{"qid": "0ac40d780bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "University of British Columbia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "University of British Columbia", "ans_kg": "University of British Columbia"}
+{"qid": "122b64480baf11ebab90acde48001122", "qtype": "inference", "gold": "Gerberge of Lorraine", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Gerberge of Lorraine", "ans_kg": "Gerberge of Lorraine"}
+{"qid": "e1f0c38c0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "France", "em_full": 1.0, "em_kg": 1.0, "ans_full": "France", "ans_kg": "France"}
+{"qid": "1dd18a37086a11ebbd5fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Crowning Touch", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Crowning Touch", "ans_kg": ""}
+{"qid": "e5bdd71f08d011ebbd95ac1f6bf848b6", "qtype": "comparison", "gold": "Henry Scheffé", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "44da8153093011ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Alien Origin", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Alien Origin", "ans_kg": ""}
+{"qid": "ddacf7580baf11ebab90acde48001122", "qtype": "inference", "gold": "Eleanor of Provence", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "d9b00ab80bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "2 August 1288", "em_full": 1.0, "em_kg": 1.0, "ans_full": "2 August 1288", "ans_kg": "2 August 1288"}
+{"qid": "6f8bb027090811ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "3.2.1.", "em_full": 1.0, "em_kg": 0.0, "ans_full": "3.2.1.", "ans_kg": ""}
+{"qid": "c370b4540bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Rasual Butler", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Rasual Butler", "ans_kg": "Rasual Butler"}
+{"qid": "b3d918160bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Nine Network", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Nine Network", "ans_kg": "Nine Network"}
+{"qid": "142afa360bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Stampede Wrestling", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "b8ef144a0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "British", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Scotland", "ans_kg": "Scotland"}
+{"qid": "b7e9eb98085311ebbd59ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Dallas 362", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Dallas 362", "ans_kg": ""}
+{"qid": "ef7aac32088511ebbd6dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Fun In The Barracks", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Fun In The Barracks", "ans_kg": ""}
+{"qid": "6ae076e40bde11eba7f7acde48001122", "qtype": "compositional", "gold": "US", "em_full": 1.0, "em_kg": 1.0, "ans_full": "US", "ans_kg": "US"}
+{"qid": "69e2bbe0094411ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Anna-Liisa", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Anna-Liisa", "ans_kg": ""}
+{"qid": "09945977084d11ebbd56ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 0.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "6b5393240bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "National Film Award for Best Music Direction", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Filmfare RD Burman Award for New Music Talent", "ans_kg": "Filmfare RD Burman Award for New Music Talent"}
+{"qid": "3d3bc0720bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Queens", "em_full": 1.0, "em_kg": 1.0, "ans_full": "South Jamaica, Queens, New York", "ans_kg": "South Jamaica, Queens, New York"}
+{"qid": "b411910a0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Bowdoin College", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Andover Theological Seminary", "ans_kg": "Andover Theological Seminary"}
+{"qid": "cf6f5bbe08cf11ebbd95ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Something Of Value", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Something Of Value", "ans_kg": ""}
+{"qid": "015d47a908a811ebbd7fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Lucignolo", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Lucignolo", "ans_kg": ""}
+{"qid": "d9e3f4aa0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "April 30, 1939", "em_full": 1.0, "em_kg": 1.0, "ans_full": "April 30, 1939", "ans_kg": "April 30, 1939"}
+{"qid": "6d79d267087211ebbd65ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "3068a40c0baf11ebab90acde48001122", "qtype": "inference", "gold": "Sigrid the Haughty", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Sigrid the Haughty", "ans_kg": "Sigrid the Haughty"}
+{"qid": "b0b7f3700bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Cross Plains", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "203b441208db11ebbd9cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "47c32ef1089511ebbd75ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "6900298c0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Sydney, Australia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Sydney", "ans_kg": "Sydney"}
+{"qid": "ac1b9ee108b911ebbd88ac1f6bf848b6", "qtype": "comparison", "gold": "Princess Raiyah Bint Hussein", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Princess Raiyah Bint Hussein", "ans_kg": ""}
+{"qid": "215f53a00bde11eba7f7acde48001122", "qtype": "compositional", "gold": "California", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Los Angeles, California", "ans_kg": "Los Angeles, California"}
+{"qid": "2c0d754e0bb011ebab90acde48001122", "qtype": "inference", "gold": "Conrad II", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Conrad II", "ans_kg": "Conrad II"}
+{"qid": "08de5d000baf11ebab90acde48001122", "qtype": "inference", "gold": "Elizabeth of Nevers", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Elizabeth of Nevers", "ans_kg": "Elizabeth of Nevers"}
+{"qid": "096e14a20bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Weston Park", "em_full": 0.0, "em_kg": 0.0, "ans_full": "London", "ans_kg": "London"}
+{"qid": "d4a23f020bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Qing dynasty", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Qing dynasty", "ans_kg": "Qing dynasty"}
+{"qid": "68de4616088a11ebbd6fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Boot Hill Bandits", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Boot Hill Bandits", "ans_kg": ""}
+{"qid": "22ea14cd08ef11ebbda8ac1f6bf848b6", "qtype": "comparison", "gold": "Nicolas Görtler", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Nicolas Görtler", "ans_kg": ""}
+{"qid": "96d29e2c0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Roman Empire", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Roman Empire", "ans_kg": "Roman Empire"}
+{"qid": "534cb9fe0baf11ebab90acde48001122", "qtype": "inference", "gold": "Louis Philippe II, Duke of Orléans", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Louis Philippe II, Duke of Orléans", "ans_kg": "Louis Philippe II, Duke of Orléans"}
+{"qid": "c933c15308c711ebbd91ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Tonight At Twelve", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Tonight At Twelve", "ans_kg": ""}
+{"qid": "73c0065c0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Spanish", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Spanish", "ans_kg": "Spanish"}
+{"qid": "88adf4ed089511ebbd75ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "575babe4087711ebbd67ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "3712624a08dd11ebbd9dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Ghost-Town Gold", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Ghost-Town Gold", "ans_kg": ""}
+{"qid": "62ce8c8e0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Chinese", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "bb8e4d040bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Ashgabat", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Ashgabat", "ans_kg": "Ashgabat"}
+{"qid": "b8d121ba099d11ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "ad437572089811ebbd77ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 0.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "d670b0ac08b111ebbd85ac1f6bf848b6", "qtype": "comparison", "gold": "Bernard Chambaz", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Bernard Chambaz", "ans_kg": ""}
+{"qid": "ea29ce5a0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Sangeet Natak Akademi Award", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Sangeet Natak Akademi Award", "ans_kg": "Sangeet Natak Akademi Award"}
+{"qid": "184e352008db11ebbd9cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "A Strange Adventure", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Strange Adventure", "ans_kg": ""}
+{"qid": "1f3ea3b00bb011ebab90acde48001122", "qtype": "inference", "gold": "Louis III, Count of Chiny", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Louis III, Count of Chiny", "ans_kg": "Louis III, Count of Chiny"}
+{"qid": "3641d5c60bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Coventry", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "6e3e70200bde11eba7f7acde48001122", "qtype": "compositional", "gold": "China", "em_full": 1.0, "em_kg": 1.0, "ans_full": "China", "ans_kg": "China"}
+{"qid": "967b39ca0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Efva Attling", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Efva Attling", "ans_kg": "Efva Attling"}
+{"qid": "3b9299900bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "La Trinité", "em_full": 1.0, "em_kg": 1.0, "ans_full": "La Trinité", "ans_kg": "La Trinité"}
+{"qid": "1900f7600baf11ebab90acde48001122", "qtype": "inference", "gold": "Hugh de Stafford, 2nd Earl of Stafford", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Hugh Stafford, 2nd Earl of Stafford", "ans_kg": "Hugh Stafford, 2nd Earl of Stafford"}
+{"qid": "6fbdeee60bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Leopoldo Torre Nilsson", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Leopoldo Torre Nilsson", "ans_kg": "Leopoldo Torre Nilsson"}
+{"qid": "28ad4ad0092a11ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "The Kiss Of Evil", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Kiss Of Evil", "ans_kg": ""}
+{"qid": "95d37580085b11ebbd5cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "One Down, Two To Go", "em_full": 1.0, "em_kg": 0.0, "ans_full": "One Down, Two To Go", "ans_kg": ""}
+{"qid": "a0ae26f60baf11ebab90acde48001122", "qtype": "inference", "gold": "Jules Lederer", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Jules Lederer", "ans_kg": "Jules Lederer"}
+{"qid": "450019aa08b111ebbd85ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Under The Lantern", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Under The Lantern", "ans_kg": ""}
+{"qid": "b051c536089e11ebbd78ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Thendral Veesum", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Thendral Veesum", "ans_kg": ""}
+{"qid": "df25946e08b211ebbd85ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "A Dream Or Two Ago", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Dream Or Two Ago", "ans_kg": ""}
+{"qid": "1d0cd6e80bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Paris", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Paris", "ans_kg": "Paris"}
+{"qid": "f88912f008da11ebbd9cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Kamakalawa", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Kamakalawa", "ans_kg": ""}
+{"qid": "33b51db508af11ebbd83ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "A Mother Of Men", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Mother Of Men", "ans_kg": ""}
+{"qid": "9cdd635f093911ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Occupation: Dreamland", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Occupation: Dreamland", "ans_kg": ""}
+{"qid": "c818d9480baf11ebab90acde48001122", "qtype": "inference", "gold": "Wigeric of Lotharingia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Wigeric of Lotharingia", "ans_kg": "Wigeric of Lotharingia"}
+{"qid": "b26e04e80bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Daniel Alomía Robles", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Daniel Alomía Robles", "ans_kg": "Daniel Alomía Robles"}
+{"qid": "eb7ece320bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Stony Brook University", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Federal University of Ceará", "ans_kg": "Federal University of Ceará"}
+{"qid": "f9c02a8c085d11ebbd5cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Five Million Look For An Heir", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Five Million Look For An Heir", "ans_kg": ""}
+{"qid": "5affe63d08f311ebbdaaac1f6bf848b6", "qtype": "comparison", "gold": "Man'S Search For Happiness", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Man'S Search For Happiness", "ans_kg": ""}
+{"qid": "ec8167b208a011ebbd78ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "La Mazurka Del Barone, Della Santa E Del Fico Fiorone", "em_full": 1.0, "em_kg": 0.0, "ans_full": "La Mazurka Del Barone, Della Santa E Del Fico Fiorone", "ans_kg": ""}
+{"qid": "fb823a6f08f711ebbdaaac1f6bf848b6", "qtype": "comparison", "gold": "Antonio Caggiano", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "747175620bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Helsingfors", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Grand Duchy of Finland", "ans_kg": "Grand Duchy of Finland"}
+{"qid": "9766cddc0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Studio City", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Studio City", "ans_kg": "Studio City"}
+{"qid": "f13a163908b311ebbd86ac1f6bf848b6", "qtype": "comparison", "gold": "Chopasni Senior Secondary School, Jodhpur", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Chopasni Senior Secondary School, Jodhpur", "ans_kg": ""}
+{"qid": "12c631c1088b11ebbd6fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Retalhos Da Vida De Um Médico", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Retalhos Da Vida De Um Médico", "ans_kg": ""}
+{"qid": "b96acba808f911ebbdaaac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "200e7a01087611ebbd67ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Buffet Froid", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Buffet Froid", "ans_kg": ""}
+{"qid": "8e07f1f00bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Mapy Cortés", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Mapy Cortés", "ans_kg": "Mapy Cortés"}
+{"qid": "d6be0cee0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Akhetaten", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Akhetaten", "ans_kg": "Akhetaten"}
+{"qid": "4aa187080baf11ebab90acde48001122", "qtype": "inference", "gold": "Isabella of Angoulême", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Gisela of Swabia", "ans_kg": "Gisela of Swabia"}
+{"qid": "77f3d9300bb011ebab90acde48001122", "qtype": "inference", "gold": "Gaston IV of Foix", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Gaston IV of Foix", "ans_kg": "Gaston IV of Foix"}
+{"qid": "feea4eb5086411ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Heinz In The Moon", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Heinz In The Moon", "ans_kg": ""}
+{"qid": "a9a4b633089c11ebbd78ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "A Yiddish World Remembered", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Yiddish World Remembered", "ans_kg": ""}
+{"qid": "f64be57a0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "August 7, 2004", "em_full": 1.0, "em_kg": 1.0, "ans_full": "August 7, 2004", "ans_kg": "August 7, 2004"}
+{"qid": "6c2aa97108d711ebbd9aac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Trouble With Jolanthe", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Trouble With Jolanthe", "ans_kg": ""}
+{"qid": "a5b095c00bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "California", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Santa Monica, California", "ans_kg": "Santa Monica, California"}
+{"qid": "8471ae5808d111ebbd95ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Graves Without A Name", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Graves Without A Name", "ans_kg": ""}
+{"qid": "769106c40bda11eba7f7acde48001122", "qtype": "compositional", "gold": "laryngeal cancer", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "5a83ed2f086611ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Vzdušné Torpédo 48", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Vzdušné Torpédo 48", "ans_kg": ""}
+{"qid": "3a3c2efe0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Germany", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Holy Roman Empire", "ans_kg": "Holy Roman Empire"}
+{"qid": "b25687fa090011ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "Saajan Bina Suhagan", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Saajan Bina Suhagan", "ans_kg": ""}
+{"qid": "b8e9d716088411ebbd6dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Şaban, Son Of Şaban", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Şaban, Son Of Şaban", "ans_kg": ""}
+{"qid": "3d03e0260bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Christ's College, Cambridge", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Christ's College, Cambridge", "ans_kg": "Christ's College, Cambridge"}
+{"qid": "8ac9de5608e011ebbda1ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Don Juan In A Girls' School", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Don Juan In A Girls' School", "ans_kg": ""}
+{"qid": "04b5e0320bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Weimar", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "eded9bbf08de11ebbd9fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Rhythm And Weep", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Rhythm And Weep", "ans_kg": ""}
+{"qid": "f872fe92096c11ebbdafac1f6bf848b6", "qtype": "comparison", "gold": "My Wife'S Lodger", "em_full": 1.0, "em_kg": 0.0, "ans_full": "My Wife'S Lodger", "ans_kg": ""}
+{"qid": "4ce1d27b08bc11ebbd88ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Elvira'S Haunted Hills", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Elvira'S Haunted Hills", "ans_kg": ""}
+{"qid": "4a9acefe0baf11ebab90acde48001122", "qtype": "inference", "gold": "Marc Allégret", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "c8c9313a0baf11ebab90acde48001122", "qtype": "inference", "gold": "Jerome, 4th Count de Salis-Soglio", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Jerome, 4th Count de Salis-Soglio", "ans_kg": "Jerome, 4th Count de Salis-Soglio"}
+{"qid": "c1b9c0ac0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "23 February 1473", "em_full": 1.0, "em_kg": 1.0, "ans_full": "23 February 1473", "ans_kg": "23 February 1473"}
+{"qid": "ab18549a0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Billy Ray Cyrus", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Billy Ray Cyrus", "ans_kg": "Billy Ray Cyrus"}
+{"qid": "2d907ba60bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "New York", "em_full": 1.0, "em_kg": 1.0, "ans_full": "New York", "ans_kg": "New York"}
+{"qid": "1efc66b60bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Forlì", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "5f5002360bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Hyderabad", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Hyderabad", "ans_kg": "Hyderabad"}
+{"qid": "f7b1002b099a11ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "363d81df08d211ebbd95ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Idols Of The Radio", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Idols Of The Radio", "ans_kg": ""}
+{"qid": "9e68cdc20bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Gloria Loring", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Gloria Loring", "ans_kg": "Gloria Loring"}
+{"qid": "1655fd7a0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Lancing College", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "eeb017fa0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Edinburgh", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "565f05fc0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "St John's College", "em_full": 1.0, "em_kg": 1.0, "ans_full": "St John's College", "ans_kg": "St John's College"}
+{"qid": "7cc68442092811ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Aami", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Aami", "ans_kg": ""}
+{"qid": "ef4907cc0baf11ebab90acde48001122", "qtype": "inference", "gold": "Kitiyakara Voralaksana", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Kitiyakara Voralaksana", "ans_kg": "Kitiyakara Voralaksana"}
+{"qid": "ba773ad00bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Yash Johar", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Yash Johar", "ans_kg": "Yash Johar"}
+{"qid": "31bfa49208e711ebbda5ac1f6bf848b6", "qtype": "comparison", "gold": "Ramsay Anderson", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Ramsay Anderson", "ans_kg": ""}
+{"qid": "90bad89e0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "San Juan, Puerto Rico", "em_full": 1.0, "em_kg": 1.0, "ans_full": "San Juan", "ans_kg": "San Juan"}
+{"qid": "6c7f03240bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Évreux", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Évreux", "ans_kg": "Évreux"}
+{"qid": "bf06c94208a711ebbd7fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "e61479860bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Reykjavík", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Reykjavík", "ans_kg": "Reykjavík"}
+{"qid": "dea2ea800bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Munich", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Munich", "ans_kg": "Munich"}
+{"qid": "b7de2a860bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Maureen O'Sullivan", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Maureen O'Sullivan", "ans_kg": "Maureen O'Sullivan"}
+{"qid": "bf9d9ad008a611ebbd7fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "dbcd3f5e0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "shot", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "c789bc3b087211ebbd66ac1f6bf848b6", "qtype": "comparison", "gold": "Natürlich Die Nelli", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Natürlich Die Nelli", "ans_kg": ""}
+{"qid": "0c0830a00baf11ebab90acde48001122", "qtype": "inference", "gold": "Elizabeth the Cuman", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Elizabeth the Cuman", "ans_kg": "Elizabeth the Cuman"}
+{"qid": "960b5ec00bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Abilene", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Abilene", "ans_kg": "Abilene"}
+{"qid": "077b294e0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Tehran", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "bac99ab40bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Great Pyramid of Giza", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Great Pyramid of Giza", "ans_kg": "Great Pyramid of Giza"}
+{"qid": "ab94845c0baf11ebab90acde48001122", "qtype": "inference", "gold": "Theuderic I", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Theuderic I", "ans_kg": "Theuderic I"}
+{"qid": "6b3de52e0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Kirchheim unter Teck", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Kirchheim unter Teck", "ans_kg": "Kirchheim unter Teck"}
+{"qid": "1bd49ae00bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Colorado", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Colorado", "ans_kg": "Colorado"}
+{"qid": "2dba81d80bde11eba7f7acde48001122", "qtype": "compositional", "gold": "hanged, drawn and quartered", "em_full": 1.0, "em_kg": 1.0, "ans_full": "hanged, drawn and quartered", "ans_kg": "hanged, drawn and quartered"}
+{"qid": "9977d29c0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "illness", "em_full": 1.0, "em_kg": 1.0, "ans_full": "short illness", "ans_kg": "short illness"}
+{"qid": "ed27bca208ac11ebbd83ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Rocking Moon", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Rocking Moon", "ans_kg": ""}
+{"qid": "445f3df708b511ebbd88ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "774fa4e20bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "21 June 1483", "em_full": 1.0, "em_kg": 1.0, "ans_full": "21 June 1483", "ans_kg": "21 June 1483"}
+{"qid": "480b4ea408ba11ebbd88ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Bad Day At Black Rock", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Bad Day At Black Rock", "ans_kg": ""}
+{"qid": "3a2ab74c087f11ebbd6bac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Madigan'S Millions", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Madigan'S Millions", "ans_kg": ""}
+{"qid": "c9c3137e0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Huntington's disease", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Huntington's disease", "ans_kg": "Huntington's disease"}
+{"qid": "3cf8c6e0084c11ebbd56ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Sweepings", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Sweepings", "ans_kg": ""}
+{"qid": "1822cbb4089111ebbd72ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Más Allá De La Aventura", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Más Allá De La Aventura", "ans_kg": ""}
+{"qid": "0c585dbc0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Suffield, Connecticut", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Suffield, Connecticut", "ans_kg": "Suffield, Connecticut"}
+{"qid": "6a215c4808df11ebbda0ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "A Question Of Attribution", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Question Of Attribution", "ans_kg": ""}
+{"qid": "7534fd16096e11ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "ad6e5c1c0baf11ebab90acde48001122", "qtype": "inference", "gold": "Ragnild Magnusdotter", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "bc69662a0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Poznań", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Posen", "ans_kg": "Posen"}
+{"qid": "f8819f3308a011ebbd78ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Her Luck In London", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Her Luck In London", "ans_kg": ""}
+{"qid": "87724861086d11ebbd62ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "La Bella Di Lodi", "em_full": 1.0, "em_kg": 0.0, "ans_full": "La Bella Di Lodi", "ans_kg": ""}
+{"qid": "2c43f3d40bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Ischia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Ischia", "ans_kg": "Ischia"}
+{"qid": "9397dcc008dd11ebbd9dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "One Minute To Twelve", "em_full": 1.0, "em_kg": 0.0, "ans_full": "One Minute To Twelve", "ans_kg": ""}
+{"qid": "5c7fbb01091a11ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Was I The Wave?", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Was I The Wave?", "ans_kg": ""}
+{"qid": "1f77cec108ad11ebbd83ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Blind Corner", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Blind Corner", "ans_kg": ""}
+{"qid": "f97bacb20bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Paris", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Paris", "ans_kg": "Paris"}
+{"qid": "2a13a676090111ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "It'S Our Life!", "em_full": 1.0, "em_kg": 0.0, "ans_full": "It'S Our Life!", "ans_kg": ""}
+{"qid": "3ccbcad20bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Palos Verdes", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Palos Verdes", "ans_kg": "Palos Verdes"}
+{"qid": "70ec660c0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "France", "em_full": 1.0, "em_kg": 1.0, "ans_full": "France", "ans_kg": "France"}
+{"qid": "7b52cb9e0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Naha, Okinawa", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Naha, Okinawa", "ans_kg": "Naha, Okinawa"}
+{"qid": "4a053eb00bb011ebab90acde48001122", "qtype": "inference", "gold": "Lady Anne Campbell", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Lady Anne Campbell", "ans_kg": "Lady Anne Campbell"}
+{"qid": "850c2ecc0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Theni", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Mallingapuram", "ans_kg": "Mallingapuram"}
+{"qid": "20a118cc0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Johannesburg, South Africa", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Johannesburg, South Africa", "ans_kg": "Johannesburg, South Africa"}
+{"qid": "a703e1160bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Rimini", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "7e73e6560bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Prostějov", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Prostějov", "ans_kg": "Prostějov"}
+{"qid": "a6f0c6ec089c11ebbd78ac1f6bf848b6", "qtype": "comparison", "gold": "Abdul Wahab Khan Tarzi", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Abdul Wahab Khan Tarzi", "ans_kg": ""}
+{"qid": "fbf191f3086611ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Vogue La Galère", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Vogue La Galère", "ans_kg": ""}
+{"qid": "d0cadba7088f11ebbd72ac1f6bf848b6", "qtype": "comparison", "gold": "Stephen De Staebler", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Stephen De Staebler", "ans_kg": ""}
+{"qid": "cff878c20bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Cebu", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "133b785c0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Rome", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Fregene", "ans_kg": "Fregene"}
+{"qid": "f12995e108ab11ebbd82ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Daughter Of Rosie O'Grady", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Daughter Of Rosie O'Grady", "ans_kg": ""}
+{"qid": "59054cad08b311ebbd86ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "2a667a5808c511ebbd8eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Nene Raju Nene Mantri", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Nene Raju Nene Mantri", "ans_kg": ""}
+{"qid": "81c9a46c0bb011ebab90acde48001122", "qtype": "inference", "gold": "Joana de Prades", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Joana de Prades", "ans_kg": "Joana de Prades"}
+{"qid": "c81d185a0baf11ebab90acde48001122", "qtype": "inference", "gold": "Henrietta Susanna Tracy", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Henrietta Susanna Tracy", "ans_kg": "Henrietta Susanna Tracy"}
+{"qid": "00ea5297094a11ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Because The Internet", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Because The Internet", "ans_kg": ""}
+{"qid": "f7ed995308d611ebbd99ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "61cc91aa088c11ebbd6fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Dirty Dancing", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Dirty Dancing", "ans_kg": ""}
+{"qid": "171e51c60bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Fårö", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Fårö", "ans_kg": "Fårö"}
+{"qid": "1c0dd3b00bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Polish-Lithuanian Commonwealth", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Polish-Lithuanian Commonwealth", "ans_kg": "Polish-Lithuanian Commonwealth"}
+{"qid": "c77037480baf11ebab90acde48001122", "qtype": "inference", "gold": "Archibald Acheson, 2nd Earl of Gosford", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Archibald Acheson, 2nd Earl of Gosford", "ans_kg": "Archibald Acheson, 2nd Earl of Gosford"}
+{"qid": "4e8195fa095b11ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Cinesound Varieties", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Cinesound Varieties", "ans_kg": ""}
+{"qid": "d15be72e0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Lewes", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "5db7e2d80bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Bratislava", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Bratislava", "ans_kg": "Bratislava"}
+{"qid": "7eb8d29a08c511ebbd8eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "49eb87280bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Westerland", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Westerland", "ans_kg": "Westerland"}
+{"qid": "5e418da00bda11eba7f7acde48001122", "qtype": "compositional", "gold": "London", "em_full": 1.0, "em_kg": 1.0, "ans_full": "London", "ans_kg": "London"}
+{"qid": "d6b470160baf11ebab90acde48001122", "qtype": "inference", "gold": "Infanta Maria Antonia of Portugal", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Infanta Maria Antonia of Portugal", "ans_kg": "Infanta Maria Antonia of Portugal"}
+{"qid": "00ce250d095f11ebbdafac1f6bf848b6", "qtype": "comparison", "gold": "Royal Treasure", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Royal Treasure", "ans_kg": ""}
+{"qid": "32ebe13e0bb011ebab90acde48001122", "qtype": "inference", "gold": "Albert II, Prince of Anhalt-Zerbst", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Albert II, Prince of Anhalt-Zerbst", "ans_kg": "Albert II, Prince of Anhalt-Zerbst"}
+{"qid": "b0ac0fc8087b11ebbd68ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Blue Collar Worker And The Hairdresser In A Whirl Of Sex And Politics", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Blue Collar Worker And The Hairdresser In A Whirl Of Sex And Politics", "ans_kg": ""}
+{"qid": "a022d8580bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Ridley Scott", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Ridley Scott", "ans_kg": "Ridley Scott"}
+{"qid": "e0036a5d086a11ebbd5fac1f6bf848b6", "qtype": "comparison", "gold": "Ela Gandhi", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Ela Gandhi", "ans_kg": ""}
+{"qid": "8cb79c16085a11ebbd5cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Flying Liftboy", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Flying Liftboy", "ans_kg": ""}
+{"qid": "95b5b8da08bd11ebbd8aac1f6bf848b6", "qtype": "comparison", "gold": "Uzhaikkum Karangal", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Uzhaikkum Karangal", "ans_kg": ""}
+{"qid": "962889100baf11ebab90acde48001122", "qtype": "inference", "gold": "Longqing", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Longqing Emperor", "ans_kg": "Longqing Emperor"}
+{"qid": "314f72c20bde11eba7f7acde48001122", "qtype": "compositional", "gold": "United States", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "29edeea4084c11ebbd56ac1f6bf848b6", "qtype": "comparison", "gold": "Overill Dwyer-Brown", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Overill Dwyer-Brown", "ans_kg": ""}
+{"qid": "702515e80bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "India", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "8cd3fe6c0baf11ebab90acde48001122", "qtype": "inference", "gold": "Fíngen mac Áedo Duib", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Fíngen mac Áedo Duib", "ans_kg": "Fíngen mac Áedo Duib"}
+{"qid": "93dec34e0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "France", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "5d71855608e711ebbda6ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Neal Of The Navy", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Neal Of The Navy", "ans_kg": ""}
+{"qid": "0ebf83cc08b511ebbd88ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Panique", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Panique", "ans_kg": ""}
+{"qid": "5d18eb8408e311ebbda4ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Hanuman Patal Vijay", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Hanuman Patal Vijay", "ans_kg": ""}
+{"qid": "a26599ea097011ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "Ghar Ki Rani", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Ghar Ki Rani", "ans_kg": ""}
+{"qid": "f2287f32089311ebbd75ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Boss And The Worker", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Boss And The Worker", "ans_kg": ""}
+{"qid": "4f0d28fb088b11ebbd6fac1f6bf848b6", "qtype": "comparison", "gold": "Adalberto Pereira Dos Santos", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "475b89f80bb011ebab90acde48001122", "qtype": "inference", "gold": "Thyra", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Lovisa of Sweden", "ans_kg": "Lovisa of Sweden"}
+{"qid": "86ae8b920baf11ebab90acde48001122", "qtype": "inference", "gold": "Alexander III of Russia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Alexander III of Russia", "ans_kg": "Alexander III of Russia"}
+{"qid": "8b590cea087011ebbd63ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Road To Singapore", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Road To Singapore", "ans_kg": ""}
+{"qid": "3f5194f00bb011ebab90acde48001122", "qtype": "inference", "gold": "Prince Harald of Denmark", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Prince Harald of Denmark", "ans_kg": "Prince Harald of Denmark"}
+{"qid": "ae741c140bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Lezhë", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "85dd56440baf11ebab90acde48001122", "qtype": "inference", "gold": "Mark Hanna", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Mark Hanna", "ans_kg": "Mark Hanna"}
+{"qid": "f34d188608cb11ebbd93ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "I'Ll Be Going Now", "em_full": 1.0, "em_kg": 0.0, "ans_full": "I'Ll Be Going Now", "ans_kg": ""}
+{"qid": "eb3d62d608ad11ebbd83ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "9e63943c085811ebbd5bac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Garde À Vue", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Garde À Vue", "ans_kg": ""}
+{"qid": "5a34b04e0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "France", "em_full": 0.0, "em_kg": 0.0, "ans_full": "German", "ans_kg": "German"}
+{"qid": "a9ef43f80baf11ebab90acde48001122", "qtype": "inference", "gold": "Charles VI of France", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Charles VI of France", "ans_kg": "Charles VI of France"}
+{"qid": "411de60c0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Oslo", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Oslo", "ans_kg": "Oslo"}
+{"qid": "d146745a089211ebbd74ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Dynamite Smith", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Dynamite Smith", "ans_kg": ""}
+{"qid": "2fcf02980bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "American", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Korean American", "ans_kg": "Korean American"}
+{"qid": "24835b720bb011ebab90acde48001122", "qtype": "inference", "gold": "Meresankh II", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Meresankh II", "ans_kg": "Meresankh II"}
+{"qid": "2866ecac08ce11ebbd94ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "En Kvinde Er Overflødig", "em_full": 1.0, "em_kg": 0.0, "ans_full": "En Kvinde Er Overflødig", "ans_kg": ""}
+{"qid": "0365ca8e0baf11ebab90acde48001122", "qtype": "inference", "gold": "Farwah bint al-Qasim", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Farwah bint al-Qasim", "ans_kg": "Farwah bint al-Qasim"}
+{"qid": "0f3c04300bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Helsinki", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "c289098a0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Valparaíso", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Valparaíso", "ans_kg": "Valparaíso"}
+{"qid": "dffa1f8a0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Kingsbury, London", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "38ad21b40bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Königstein im Taunus", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Königstein im Taunus", "ans_kg": "Königstein im Taunus"}
+{"qid": "956a70660bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "10 November 1871", "em_full": 1.0, "em_kg": 1.0, "ans_full": "10 November 1871", "ans_kg": "10 November 1871"}
+{"qid": "34a4446e091411ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "A Scream From Silence", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Scream From Silence", "ans_kg": ""}
+{"qid": "d64d24180bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Weston-super-Mare, Somerset", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Somerset", "ans_kg": "Somerset"}
+{"qid": "9caa68c80bda11eba7f7acde48001122", "qtype": "compositional", "gold": "20 April 1434", "em_full": 1.0, "em_kg": 1.0, "ans_full": "20 April 1434", "ans_kg": "20 April 1434"}
+{"qid": "e05d2d96086311ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Lutaru Lalna", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Lutaru Lalna", "ans_kg": ""}
+{"qid": "146c16520bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Florida Atlantic", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "57eac88c0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "West Branch, Iowa", "em_full": 1.0, "em_kg": 1.0, "ans_full": "West Branch, Iowa", "ans_kg": "West Branch, Iowa"}
+{"qid": "086e57720bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "British", "em_full": 1.0, "em_kg": 1.0, "ans_full": "British", "ans_kg": "British"}
+{"qid": "7d569b9108ab11ebbd82ac1f6bf848b6", "qtype": "comparison", "gold": "Emmanuel Goffi", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Emmanuel Goffi", "ans_kg": ""}
+{"qid": "4d3f931d095a11ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Besix", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Besix", "ans_kg": ""}
+{"qid": "0dc61372094b11ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Nesmrtelná Teta", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Nesmrtelná Teta", "ans_kg": ""}
+{"qid": "63d16c1c0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Saqqara", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Saqqara", "ans_kg": "Saqqara"}
+{"qid": "dab3639a08a611ebbd7fac1f6bf848b6", "qtype": "comparison", "gold": "Bernardo Freitas", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Bernardo Freitas", "ans_kg": ""}
+{"qid": "bcc4e26c08c111ebbd8bac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "a3f2dc13098911ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "677658e80bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Irish", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "bead88300bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Celle", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Celle", "ans_kg": "Celle"}
+{"qid": "1bfdd2d20bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Otto Carlmar", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Otto Carlmar", "ans_kg": "Otto Carlmar"}
+{"qid": "7f98e4a2086311ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Marriage In Name Only", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Marriage In Name Only", "ans_kg": ""}
+{"qid": "8da9737a0bb011ebab90acde48001122", "qtype": "inference", "gold": "Prince Yi Kang", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Prince Yi Kang", "ans_kg": "Prince Yi Kang"}
+{"qid": "5ff9cc8c0baf11ebab90acde48001122", "qtype": "inference", "gold": "Sir Thomas Lawley, 1st Baronet", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Sir Thomas Lawley, 1st Baronet", "ans_kg": "Sir Thomas Lawley, 1st Baronet"}
+{"qid": "215df1140bb011ebab90acde48001122", "qtype": "inference", "gold": "John Lyon, 3rd Lord Glamis", "em_full": 1.0, "em_kg": 1.0, "ans_full": "John Lyon, 3rd Lord Glamis", "ans_kg": "John Lyon, 3rd Lord Glamis"}
+{"qid": "ae2c67dc085f11ebbd5dac1f6bf848b6", "qtype": "comparison", "gold": "How To Make Love To A Negro Without Getting Tired", "em_full": 1.0, "em_kg": 0.0, "ans_full": "How To Make Love To A Negro Without Getting Tired", "ans_kg": ""}
+{"qid": "3d2336700bb011ebab90acde48001122", "qtype": "inference", "gold": "Marie I de Coucy, Countess of Soissons", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Marie I de Coucy, Countess of Soissons", "ans_kg": "Marie I de Coucy, Countess of Soissons"}
+{"qid": "9792990e087511ebbd67ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "A Gathering Of Eagles", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Gathering Of Eagles", "ans_kg": ""}
+{"qid": "f5855305089211ebbd74ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "King Of The Zombies", "em_full": 1.0, "em_kg": 0.0, "ans_full": "King Of The Zombies", "ans_kg": ""}
+{"qid": "d082dda80bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "UCLA", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Amtrak", "ans_kg": "Amtrak"}
+{"qid": "c077f89508e711ebbda6ac1f6bf848b6", "qtype": "comparison", "gold": "The Last Day Of School Before Christmas", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Last Day Of School Before Christmas", "ans_kg": ""}
+{"qid": "6970df82088811ebbd6eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "An Italian Romance", "em_full": 1.0, "em_kg": 0.0, "ans_full": "An Italian Romance", "ans_kg": ""}
+{"qid": "45ad25da08db11ebbd9cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "To Walk With Lions", "em_full": 1.0, "em_kg": 0.0, "ans_full": "To Walk With Lions", "ans_kg": ""}
+{"qid": "fb1d2b4a0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "France", "em_full": 1.0, "em_kg": 1.0, "ans_full": "France", "ans_kg": "France"}
+{"qid": "0f696858088111ebbd6dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Sons Of Ingmar", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Sons Of Ingmar", "ans_kg": ""}
+{"qid": "5fdf9c8008b311ebbd86ac1f6bf848b6", "qtype": "comparison", "gold": "Huchtenburg", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "d52aa2a20bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Strasbourg", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Strasbourg", "ans_kg": "Strasbourg"}
+{"qid": "87e34cd908ac11ebbd83ac1f6bf848b6", "qtype": "comparison", "gold": "Mouloud Feraoun", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Mouloud Feraoun", "ans_kg": ""}
+{"qid": "7f20efa00baf11ebab90acde48001122", "qtype": "inference", "gold": "Maria Amalia of Naples and Sicily", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Maria Amalia of Naples and Sicily", "ans_kg": "Maria Amalia of Naples and Sicily"}
+{"qid": "16ee4aa308be11ebbd8aac1f6bf848b6", "qtype": "comparison", "gold": "Ernest William Goodpasture", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Ernest William Goodpasture", "ans_kg": ""}
+{"qid": "9946e9180bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Paris", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Paris", "ans_kg": "Paris"}
+{"qid": "9cf255e3088911ebbd6eac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "32eca0e20bb011ebab90acde48001122", "qtype": "inference", "gold": "Louise d'Aumont", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Louise d'Aumont", "ans_kg": "Louise d'Aumont"}
+{"qid": "afc6b59708b611ebbd88ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Betrayed Women", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Betrayed Women", "ans_kg": ""}
+{"qid": "e476b380090c11ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "Beans And Fatback", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Beans And Fatback", "ans_kg": ""}
+{"qid": "714be735088c11ebbd6fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Phantom India", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Phantom India", "ans_kg": ""}
+{"qid": "fa135f6208db11ebbd9cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Secret Strings", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Secret Strings", "ans_kg": ""}
+{"qid": "a457e11c0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Gisela Elsner", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Gisela Elsner", "ans_kg": "Gisela Elsner"}
+{"qid": "6ce7c6c00bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "1323", "em_full": 1.0, "em_kg": 1.0, "ans_full": "1323", "ans_kg": "1323"}
+{"qid": "38338e8f08e111ebbda2ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Devil On Deck", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Devil On Deck", "ans_kg": ""}
+{"qid": "3617c14e0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "16 August 1932", "em_full": 1.0, "em_kg": 1.0, "ans_full": "16 August 1932", "ans_kg": "16 August 1932"}
+{"qid": "3ae059580bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Albuquerque, New Mexico", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Albuquerque", "ans_kg": "Albuquerque"}
+{"qid": "cbf79faa088911ebbd6eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Campaign Of Hate: Russia And Gay Propaganda", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Campaign Of Hate: Russia And Gay Propaganda", "ans_kg": ""}
+{"qid": "a228b5dc084911ebbd55ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Olsen Gang In Jutland", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Olsen Gang In Jutland", "ans_kg": ""}
+{"qid": "7250010e0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Wawel Cathedral", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "6842323e0bb011ebab90acde48001122", "qtype": "inference", "gold": "Christian August of Holstein-Gottorp, Prince of Eutin", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Christian August of Holstein-Gottorp, Prince of Eutin", "ans_kg": "Christian August of Holstein-Gottorp, Prince of Eutin"}
+{"qid": "bffe56600bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Swiss", "em_full": 1.0, "em_kg": 1.0, "ans_full": "American", "ans_kg": "American"}
+{"qid": "914033c60baf11ebab90acde48001122", "qtype": "inference", "gold": "Odo II, Count of Blois", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Odo II, Count of Blois", "ans_kg": "Odo II, Count of Blois"}
+{"qid": "525193fc0bb011ebab90acde48001122", "qtype": "inference", "gold": "Jacques", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Henri de Savoie, 4th Duc de Nemours", "ans_kg": "Henri de Savoie, 4th Duc de Nemours"}
+{"qid": "cd45d99808f211ebbdaaac1f6bf848b6", "qtype": "comparison", "gold": "Nandhi", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Nandhi", "ans_kg": ""}
+{"qid": "1848f4920bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Konya", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "8b884d040bd911eba7f7acde48001122", "qtype": "compositional", "gold": "San Ferdinando di Puglia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Italy", "ans_kg": "Italy"}
+{"qid": "bef95be60bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Pyay", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "39240f9a08b811ebbd88ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Let'S Live Again", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Let'S Live Again", "ans_kg": ""}
+{"qid": "5e9a065e088f11ebbd72ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Pour La Peau D'Un Flic", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Pour La Peau D'Un Flic", "ans_kg": ""}
+{"qid": "579db8dc0baf11ebab90acde48001122", "qtype": "inference", "gold": "Iyasu I", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Iyasu I", "ans_kg": "Iyasu I"}
+{"qid": "cdb8b7540bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Westwood Village Memorial Park Cemetery", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Los Angeles", "ans_kg": "Los Angeles"}
+{"qid": "5deff9420bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "25 July 1182", "em_full": 1.0, "em_kg": 1.0, "ans_full": "25 July 1182", "ans_kg": "25 July 1182"}
+{"qid": "21eb73c708af11ebbd83ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "84b900aa0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Camas", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Camas, Washington", "ans_kg": "Camas, Washington"}
+{"qid": "b42a916c0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Polish–Lithuanian Commonwealth", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Polish–Lithuanian Commonwealth", "ans_kg": "Polish–Lithuanian Commonwealth"}
+{"qid": "081aefc4086111ebbd5dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Emperor'S Ball", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Emperor'S Ball", "ans_kg": ""}
+{"qid": "e710322e089911ebbd77ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "c1d45a9e0baf11ebab90acde48001122", "qtype": "inference", "gold": "Connla Cáem", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Connla Cáem", "ans_kg": "Connla Cáem"}
+{"qid": "8dcab52d092f11ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "e30de52a0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Santiago del Estero", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Santiago del Estero", "ans_kg": "Santiago del Estero"}
+{"qid": "583d12bc096b11ebbdafac1f6bf848b6", "qtype": "comparison", "gold": "The Battle Of The Rails", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Battle Of The Rails", "ans_kg": ""}
+{"qid": "e81fc36c0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "QV66", "em_full": 1.0, "em_kg": 1.0, "ans_full": "QV66", "ans_kg": "QV66"}
+{"qid": "f6e6ddfc0bae11ebab90acde48001122", "qtype": "inference", "gold": "Frederick VIII, Duke of Schleswig-Holstein", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Frederick VIII, Duke of Schleswig-Holstein", "ans_kg": "Frederick VIII, Duke of Schleswig-Holstein"}
+{"qid": "922019dc08d011ebbd95ac1f6bf848b6", "qtype": "comparison", "gold": "Zhang Mengying", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Zhang Mengying", "ans_kg": ""}
+{"qid": "b8e03e4c0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "American", "em_full": 1.0, "em_kg": 1.0, "ans_full": "American", "ans_kg": "American"}
+{"qid": "6be622f3089411ebbd75ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Maine Pyaar Kyun Kiya?", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Maine Pyaar Kyun Kiya?", "ans_kg": ""}
+{"qid": "22457b2c0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Saffron Walden", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Saffron Walden", "ans_kg": "Saffron Walden"}
+{"qid": "f99150ee0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "English", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "361b56400bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Bakersfield", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Oildale", "ans_kg": "Oildale"}
+{"qid": "95e9339a095011ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "The Incredibly Strange Creatures Who Stopped Living And Became Mixed-Up Zombies", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Incredibly Strange Creatures Who Stopped Living And Became Mixed-Up Zombies", "ans_kg": ""}
+{"qid": "1eb681500bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Rohan Marley", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Rohan Marley", "ans_kg": "Rohan Marley"}
+{"qid": "ce103d440bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Theni", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Mallingapuram", "ans_kg": "Mallingapuram"}
+{"qid": "b6e4474808a311ebbd7bac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Tell It To The Bees", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Tell It To The Bees", "ans_kg": ""}
+{"qid": "6398d2d00bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Argentine", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Argentina", "ans_kg": "Argentina"}
+{"qid": "14552e680bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Rome", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Rome", "ans_kg": "Rome"}
+{"qid": "4572eff008b311ebbd86ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Third Visitor", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Third Visitor", "ans_kg": ""}
+{"qid": "5b6fc7880bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Annelise Hovmand", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Annelise Hovmand", "ans_kg": "Annelise Hovmand"}
+{"qid": "f41fd752086811ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Soul'S Cycle", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Soul'S Cycle", "ans_kg": ""}
+{"qid": "64ed06f40bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Rudolstadt", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Rudolstadt", "ans_kg": "Rudolstadt"}
+{"qid": "1813515b089311ebbd74ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Bloody Moon", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Bloody Moon", "ans_kg": ""}
+{"qid": "828b1390093511ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Crossing Delancey", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Crossing Delancey", "ans_kg": ""}
+{"qid": "e0aef41508ae11ebbd83ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "249f509c08e611ebbda4ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Beat Girl", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Beat Girl", "ans_kg": ""}
+{"qid": "f8aa0d06086311ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Cast Up By The Sea", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Cast Up By The Sea", "ans_kg": ""}
+{"qid": "579389860bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Béziers", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Béziers", "ans_kg": "Béziers"}
+{"qid": "55f41a7f085511ebbd59ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "77cecc800bb011ebab90acde48001122", "qtype": "inference", "gold": "Elizabeth Stewart", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Elizabeth Stewart", "ans_kg": "Elizabeth Stewart"}
+{"qid": "4e4d44440bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Parkinson", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Parkinson", "ans_kg": "Parkinson"}
+{"qid": "48ad0aca0bb011ebab90acde48001122", "qtype": "inference", "gold": "Roger Mortimer, 1st Earl of March", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Roger Mortimer, 1st Earl of March", "ans_kg": "Roger Mortimer, 1st Earl of March"}
+{"qid": "9d3c3b060bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "English", "em_full": 0.0, "em_kg": 0.0, "ans_full": "England", "ans_kg": "England"}
+{"qid": "60acf35c0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Fearless Nadia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Fearless Nadia", "ans_kg": "Fearless Nadia"}
+{"qid": "c26c16b5086611ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Valentin The Good", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Valentin The Good", "ans_kg": ""}
+{"qid": "8ede14580bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Dresden", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "d5cb95f108b511ebbd88ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Ruben Guthrie", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Ruben Guthrie", "ans_kg": ""}
+{"qid": "a8dc19ef08fa11ebbdacac1f6bf848b6", "qtype": "comparison", "gold": "Marc Burrows", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Marc Burrows", "ans_kg": ""}
+{"qid": "184d5d440bb011ebab90acde48001122", "qtype": "inference", "gold": "Siemowit III, Duke of Masovia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Siemowit III, Duke of Masovia", "ans_kg": "Siemowit III, Duke of Masovia"}
+{"qid": "13476e200bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Berlin", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Berlin", "ans_kg": "Berlin"}
+{"qid": "bf880fd808b711ebbd88ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Varakatnam", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Varakatnam", "ans_kg": ""}
+{"qid": "9ab966100bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Commercy", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "6a16f4d608e611ebbda5ac1f6bf848b6", "qtype": "comparison", "gold": "Tit Liviu Chinezu", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Tit Liviu Chinezu", "ans_kg": ""}
+{"qid": "8109b3800bda11eba7f7acde48001122", "qtype": "compositional", "gold": "17 November 1845", "em_full": 1.0, "em_kg": 1.0, "ans_full": "17 November 1845", "ans_kg": "17 November 1845"}
+{"qid": "5d46fb540baf11ebab90acde48001122", "qtype": "inference", "gold": "Elisabeth Farnese", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Elisabeth Farnese", "ans_kg": "Elisabeth Farnese"}
+{"qid": "9affe3e40bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Přerov", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Přerov", "ans_kg": "Přerov"}
+{"qid": "497c1bdb094911ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Sol Niger Within", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Sol Niger Within", "ans_kg": ""}
+{"qid": "ccf4967c0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "American", "em_full": 1.0, "em_kg": 1.0, "ans_full": "American", "ans_kg": "American"}
+{"qid": "61e66a28086911ebbd5eac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "ded710180bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Neapolitan", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "91e7e3780baf11ebab90acde48001122", "qtype": "inference", "gold": "Kim Jong-il", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Kim Jong-il", "ans_kg": "Kim Jong-il"}
+{"qid": "12f91576089111ebbd72ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "All The Sins Of The Earth", "em_full": 1.0, "em_kg": 0.0, "ans_full": "All The Sins Of The Earth", "ans_kg": ""}
+{"qid": "96bf78ee0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Öndörkhaan", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Mongolia", "ans_kg": "Mongolia"}
+{"qid": "df6ec5f60bd911eba7f7acde48001122", "qtype": "compositional", "gold": "New York", "em_full": 1.0, "em_kg": 1.0, "ans_full": "New York", "ans_kg": "New York"}
+{"qid": "6edbf9d608a411ebbd7cac1f6bf848b6", "qtype": "comparison", "gold": "Jonetani Ralulu", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Jonetani Ralulu", "ans_kg": ""}
+{"qid": "58e236320baf11ebab90acde48001122", "qtype": "inference", "gold": "Fernando García de Hita", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Fernando García de Hita", "ans_kg": "Fernando García de Hita"}
+{"qid": "76e8c33e096e11ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "Rivaaj", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Rivaaj", "ans_kg": ""}
+{"qid": "2bde31980bde11eba7f7acde48001122", "qtype": "compositional", "gold": "American", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Wakefield, Michigan", "ans_kg": "Wakefield, Michigan"}
+{"qid": "129b312e0baf11ebab90acde48001122", "qtype": "inference", "gold": "Sir Paul Gore, 1st Baronet", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Sir Paul Gore, 1st Baronet", "ans_kg": "Sir Paul Gore, 1st Baronet"}
+{"qid": "43c8e38e0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Virginia Bourbon del Monte", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Virginia Agnelli", "ans_kg": "Virginia Agnelli"}
+{"qid": "5750bfd20bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Jean Harlow", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Jean Harlow", "ans_kg": "Jean Harlow"}
+{"qid": "f6f9fbdc0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Italy", "em_full": 1.0, "em_kg": 1.0, "ans_full": "France", "ans_kg": "France"}
+{"qid": "33c3fd3e0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Brno", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Brno", "ans_kg": "Brno"}
+{"qid": "cd814a34088811ebbd6eac1f6bf848b6", "qtype": "comparison", "gold": "George Hypolite", "em_full": 1.0, "em_kg": 0.0, "ans_full": "George Hypolite", "ans_kg": ""}
+{"qid": "2a06ac6808b311ebbd86ac1f6bf848b6", "qtype": "comparison", "gold": "Tiny Times 3", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Tiny Times 3", "ans_kg": ""}
+{"qid": "b583abd20baf11ebab90acde48001122", "qtype": "inference", "gold": "'Adud al-Dawla", "em_full": 1.0, "em_kg": 1.0, "ans_full": "'Adud al-Dawla", "ans_kg": "'Adud al-Dawla"}
+{"qid": "3685f31a0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Academy of Fine Arts Vienna", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Academy of Fine Arts Vienna", "ans_kg": "Academy of Fine Arts Vienna"}
+{"qid": "9b03b5fc0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Austrian", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Austria", "ans_kg": "Austria"}
+{"qid": "a59539480bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Mills College", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Mills College", "ans_kg": "Mills College"}
+{"qid": "17ba791a0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "French", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Australia", "ans_kg": "Australia"}
+{"qid": "af7c73c80bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "National Film School in Łódź", "em_full": 1.0, "em_kg": 1.0, "ans_full": "National Film School in Łódź", "ans_kg": "National Film School in Łódź"}
+{"qid": "845645da0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "São Paulo", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "08d00bcc0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "14 September 1964", "em_full": 1.0, "em_kg": 1.0, "ans_full": "1246", "ans_kg": "1246"}
+{"qid": "e6a74e020bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Memphis", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "f75d22fa095d11ebbdafac1f6bf848b6", "qtype": "comparison", "gold": "Age Of The Dragons", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Age Of The Dragons", "ans_kg": ""}
+{"qid": "e765d558090911ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "How Poets Are Enjoying Their Lives", "em_full": 1.0, "em_kg": 0.0, "ans_full": "How Poets Are Enjoying Their Lives", "ans_kg": ""}
+{"qid": "ad66091e0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Southampton", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Southampton, New York", "ans_kg": "Southampton, New York"}
+{"qid": "2ad0448f088811ebbd6eac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "9a1b06b60bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Florida Atlantic", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Florida Atlantic University", "ans_kg": "Florida Atlantic University"}
+{"qid": "b60fd6a20bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Total Nonstop Action Wrestling", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Jim Crockett Promotions", "ans_kg": "Jim Crockett Promotions"}
+{"qid": "c0409500088f11ebbd72ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "19cc102e088211ebbd6dac1f6bf848b6", "qtype": "comparison", "gold": "Ross Clark", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Ross Clark", "ans_kg": ""}
+{"qid": "64d2a3ae0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "3 June 1801", "em_full": 1.0, "em_kg": 1.0, "ans_full": "1828", "ans_kg": "1828"}
+{"qid": "c5ae29fc0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Writtle", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Writtle", "ans_kg": "Writtle"}
+{"qid": "169e179a0bb011ebab90acde48001122", "qtype": "inference", "gold": "Muryeong", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Muryeong", "ans_kg": "Muryeong"}
+{"qid": "f343220e08d211ebbd96ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "ed1b71de08de11ebbd9fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Rhythm And Weep", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Rhythm And Weep", "ans_kg": ""}
+{"qid": "eb24752c089011ebbd72ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "In The First Degree", "em_full": 1.0, "em_kg": 0.0, "ans_full": "In The First Degree", "ans_kg": ""}
+{"qid": "5c04f9c00bb011ebab90acde48001122", "qtype": "inference", "gold": "Richard de Umfraville", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Richard de Umfraville", "ans_kg": "Richard de Umfraville"}
+{"qid": "6a701bca0bb011ebab90acde48001122", "qtype": "inference", "gold": "Joanna of Hainaut", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Joanna of Hainaut", "ans_kg": "Joanna of Hainaut"}
+{"qid": "1b4bb64608c511ebbd8eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Another Language", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Another Language", "ans_kg": ""}
+{"qid": "2589790108b011ebbd84ac1f6bf848b6", "qtype": "comparison", "gold": "Brother Liu And Brother Wang On The Roads In Taiwan", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Brother Liu And Brother Wang On The Roads In Taiwan", "ans_kg": ""}
+{"qid": "a8f4816708ad11ebbd83ac1f6bf848b6", "qtype": "comparison", "gold": "Melvin Kranzberg", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "2de3495a0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Hunsur", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Hunsur", "ans_kg": "Hunsur"}
+{"qid": "bbaa84b60bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Hanover", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Hanover", "ans_kg": "Hanover"}
+{"qid": "abaff0940bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Mymensingh Medical College", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "b8960ed408b011ebbd85ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "f29525d60bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Jaffna, Sri Lanka", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Jaffna", "ans_kg": "Jaffna"}
+{"qid": "8d91732e0bb011ebab90acde48001122", "qtype": "inference", "gold": "Albert I, Prince of Anhalt-Zerbst", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Albert I, Prince of Anhalt-Zerbst", "ans_kg": "Albert I, Prince of Anhalt-Zerbst"}
+{"qid": "16e632b80bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Roman", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "71dbcd8e0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Tanis", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "791396a60bd911eba7f7acde48001122", "qtype": "compositional", "gold": "BRIT Awards", "em_full": 1.0, "em_kg": 1.0, "ans_full": "BRIT Awards", "ans_kg": "BRIT Awards"}
+{"qid": "95fc33400bd911eba7f7acde48001122", "qtype": "compositional", "gold": "French", "em_full": 1.0, "em_kg": 1.0, "ans_full": "American", "ans_kg": "American"}
+{"qid": "8cdc97de0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "San Diego", "em_full": 1.0, "em_kg": 1.0, "ans_full": "San Diego, California", "ans_kg": "San Diego, California"}
+{"qid": "cef85d800bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Parkinson's disease", "em_full": 1.0, "em_kg": 1.0, "ans_full": "complications from Parkinson's disease", "ans_kg": "Parkinson's disease"}
+{"qid": "6e0f4e5d08e211ebbda4ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Newness", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Newness", "ans_kg": ""}
+{"qid": "68bb42e00bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Yale", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Germantown Friends School", "ans_kg": "Germantown Friends School"}
+{"qid": "de7c73480bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Jerseyville", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Jerseyville", "ans_kg": "Jerseyville"}
+{"qid": "7fc10b4c087211ebbd66ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Miles From Home", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Miles From Home", "ans_kg": ""}
+{"qid": "0d97858808c111ebbd8aac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Oriental Nights", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Oriental Nights", "ans_kg": ""}
+{"qid": "05ff422508cc11ebbd93ac1f6bf848b6", "qtype": "comparison", "gold": "Dudley Russell", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Dudley Russell", "ans_kg": ""}
+{"qid": "3450ecb008c511ebbd8eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Behind Prison Gates", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Behind Prison Gates", "ans_kg": ""}
+{"qid": "0a65b7300bb011ebab90acde48001122", "qtype": "inference", "gold": "Joseph, Duke of Saxe-Altenburg", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Joseph, Duke of Saxe-Altenburg", "ans_kg": "Joseph, Duke of Saxe-Altenburg"}
+{"qid": "7b33f605088411ebbd6dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Taipei Story", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Taipei Story", "ans_kg": ""}
+{"qid": "2c95284e0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Foshan", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Foshan City", "ans_kg": "Foshan City"}
+{"qid": "a6651e4c089e11ebbd78ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "d3dc1cbc097211ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "8171f7920bda11eba7f7acde48001122", "qtype": "compositional", "gold": "pneumonia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "pneumonia", "ans_kg": "pneumonia"}
+{"qid": "e5991727086711ebbd5eac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "a197a90e086011ebbd5dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Eradu Rekhegalu", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Eradu Rekhegalu", "ans_kg": ""}
+{"qid": "02912df60baf11ebab90acde48001122", "qtype": "inference", "gold": "Eleanor of Aquitaine", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Duchess Eleanor of Aquitaine", "ans_kg": "Duchess Eleanor of Aquitaine"}
+{"qid": "6a37394e0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Mississauga", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "410ea9b20bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Esparza", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "94e16743087211ebbd66ac1f6bf848b6", "qtype": "comparison", "gold": "A Night Of Horror", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "99c78ca608e611ebbda5ac1f6bf848b6", "qtype": "comparison", "gold": "Vedran Purić", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Vedran Purić", "ans_kg": ""}
+{"qid": "2e419977088111ebbd6dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "To Mary – With Love", "em_full": 1.0, "em_kg": 0.0, "ans_full": "To Mary – With Love", "ans_kg": ""}
+{"qid": "7a93fc8a088e11ebbd70ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "11 Flowers", "em_full": 1.0, "em_kg": 0.0, "ans_full": "11 Flowers", "ans_kg": ""}
+{"qid": "c09c7c060baf11ebab90acde48001122", "qtype": "inference", "gold": "Princess Therese of Nassau-Weilburg", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Princess Therese of Nassau-Weilburg", "ans_kg": "Princess Therese of Nassau-Weilburg"}
+{"qid": "b7f44ced090d11ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "God In Heaven... Arizona On Earth", "em_full": 1.0, "em_kg": 0.0, "ans_full": "God In Heaven... Arizona On Earth", "ans_kg": ""}
+{"qid": "c92dac4e0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Kassel", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "f9db61ba0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Army", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Army", "ans_kg": "Army"}
+{"qid": "71a137c6084a11ebbd56ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "bc096c180bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "20 June 1634", "em_full": 1.0, "em_kg": 1.0, "ans_full": "20 June 1634", "ans_kg": "20 June 1634"}
+{"qid": "602729aa0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Bakersfield, California", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Bakersfield, California", "ans_kg": "Bakersfield, California"}
+{"qid": "37f8b9d20bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "November 7, 1916", "em_full": 1.0, "em_kg": 1.0, "ans_full": "November 7, 1916", "ans_kg": "November 7, 1916"}
+{"qid": "593381a80bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "St. Peter's Basilica", "em_full": 1.0, "em_kg": 1.0, "ans_full": "St. Peter's Basilica", "ans_kg": "St. Peter's Basilica"}
+{"qid": "12668d0c085311ebbd58ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "fc2f7e460bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Rēzekne", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Rēzekne", "ans_kg": "Rēzekne"}
+{"qid": "f4a616ac0bae11ebab90acde48001122", "qtype": "inference", "gold": "Adelaide, Countess of Soissons", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Adelaide, Countess of Soissons", "ans_kg": "Adelaide, Countess of Soissons"}
+{"qid": "1f38945c0bb011ebab90acde48001122", "qtype": "inference", "gold": "George III, Count of Erbach-Breuberg", "em_full": 1.0, "em_kg": 1.0, "ans_full": "George III, Count of Erbach-Breuberg", "ans_kg": "George III, Count of Erbach-Breuberg"}
+{"qid": "6c07292808cd11ebbd93ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Dissolved And Effused", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Dissolved And Effused", "ans_kg": ""}
+{"qid": "1bb538ec0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Leningrad", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Leningrad", "ans_kg": "Leningrad"}
+{"qid": "9b08d2780bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Japan", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "f66993ce0bae11ebab90acde48001122", "qtype": "inference", "gold": "Anna of Eppstein-Königstein", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Anna of Eppstein-Königstein", "ans_kg": "Anna of Eppstein-Königstein"}
+{"qid": "f5648762086711ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Fugitive Rage", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Fugitive Rage", "ans_kg": ""}
+{"qid": "8879d5b60bb011ebab90acde48001122", "qtype": "inference", "gold": "Grand Duke Paul Alexandrovich of Russia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Grand Duke Paul Alexandrovich of Russia", "ans_kg": "Grand Duke Paul Alexandrovich of Russia"}
+{"qid": "06d9b7aa0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Moreno Valley", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Moreno Valley", "ans_kg": "Moreno Valley"}
+{"qid": "c42bcfc0084911ebbd55ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "2a234d2d089911ebbd77ac1f6bf848b6", "qtype": "comparison", "gold": "Peter Seton Hay", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Peter Seton Hay", "ans_kg": ""}
+{"qid": "9042c21c0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "31 January 1330", "em_full": 1.0, "em_kg": 1.0, "ans_full": "31 January 1330", "ans_kg": "31 January 1330"}
+{"qid": "0f104449087311ebbd66ac1f6bf848b6", "qtype": "comparison", "gold": "Adnen Helali", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Adnen Helali", "ans_kg": ""}
+{"qid": "cd56b2d708c111ebbd8bac1f6bf848b6", "qtype": "comparison", "gold": "Legend Of The Sea Wolf", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Legend Of The Sea Wolf", "ans_kg": ""}
+{"qid": "593e5cfa08be11ebbd8aac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "0234f1ec0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Lao", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Lan Xang", "ans_kg": "Lan Xang"}
+{"qid": "61e86d5a0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Hong Kong Academy for Performing Arts", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Hong Kong Academy for Performing Arts", "ans_kg": "Hong Kong Academy for Performing Arts"}
+{"qid": "e0797e3c08f511ebbdaaac1f6bf848b6", "qtype": "comparison", "gold": "The Legend Of Paul And Paula", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Legend Of Paul And Paula", "ans_kg": ""}
+{"qid": "5e075efe095811ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "4b3014b809b411ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "6b62ba5a0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "United Kingdom", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Germany", "ans_kg": "Germany"}
+{"qid": "6427df5c086611ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Young Buffalo Bill", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Young Buffalo Bill", "ans_kg": ""}
+{"qid": "7fcdac2e0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Parkinson", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Parkinson", "ans_kg": "Parkinson"}
+{"qid": "471af9880bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "London", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "89db525e0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Madrid", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Madrid", "ans_kg": "Madrid"}
+{"qid": "e5c738900bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "New York", "em_full": 1.0, "em_kg": 1.0, "ans_full": "New York", "ans_kg": "New York"}
+{"qid": "8b62cbbd08bc11ebbd88ac1f6bf848b6", "qtype": "comparison", "gold": "André Piters", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "8bccf6360bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Leicester", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "0b1244de0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Coral Gables, Florida", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Coral Gables, Florida", "ans_kg": "Coral Gables, Florida"}
+{"qid": "60c67bce0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "French", "em_full": 1.0, "em_kg": 1.0, "ans_full": "France", "ans_kg": "France"}
+{"qid": "62fc67720bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "New York", "em_full": 1.0, "em_kg": 1.0, "ans_full": "New York", "ans_kg": "New York"}
+{"qid": "3f0eaa5e089611ebbd76ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "This Love Of Ours", "em_full": 1.0, "em_kg": 0.0, "ans_full": "This Love Of Ours", "ans_kg": ""}
+{"qid": "25ffa50e08f511ebbdaaac1f6bf848b6", "qtype": "comparison", "gold": "Ralf Wohlleben", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Ralf Wohlleben", "ans_kg": ""}
+{"qid": "5aebb9af08c511ebbd8eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "One Woman To Another", "em_full": 1.0, "em_kg": 0.0, "ans_full": "One Woman To Another", "ans_kg": ""}
+{"qid": "6723781008b611ebbd88ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Last House On The Beach", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Last House On The Beach", "ans_kg": ""}
+{"qid": "c97a9d3c08c411ebbd8eac1f6bf848b6", "qtype": "comparison", "gold": "Penang Free School", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Penang Free School", "ans_kg": ""}
+{"qid": "4554d82a0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Hagfors", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Hagfors", "ans_kg": "Hagfors"}
+{"qid": "3f5c3d7e0bb011ebab90acde48001122", "qtype": "inference", "gold": "Henry VIII the Sparrow", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Henry VIII the Sparrow", "ans_kg": "Henry VIII the Sparrow"}
+{"qid": "d966c61208ab11ebbd82ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "c3a04dcc08a511ebbd7dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 0.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "4096c23c0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "San Ferdinando di Puglia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Italy", "ans_kg": "Italy"}
+{"qid": "fde3a7880bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "7 September 1868", "em_full": 1.0, "em_kg": 1.0, "ans_full": "7 September 1868", "ans_kg": "7 September 1868"}
+{"qid": "f3798752088c11ebbd70ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Anything Once", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Anything Once", "ans_kg": ""}
+{"qid": "788976e40baf11ebab90acde48001122", "qtype": "inference", "gold": "Joan of Acre", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Joan of Acre", "ans_kg": "Joan of Acre"}
+{"qid": "40f3e0ca087111ebbd63ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "A Soldier'S Oath", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Soldier'S Oath", "ans_kg": ""}
+{"qid": "2895660a0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Khenifra", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Khenifra", "ans_kg": "Khenifra"}
+{"qid": "4a9c5bde0baf11ebab90acde48001122", "qtype": "inference", "gold": "Elisabeth Dorothea of Saxe-Gotha-Altenburg", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Elisabeth Dorothea of Saxe-Gotha-Altenburg", "ans_kg": "Elisabeth Dorothea of Saxe-Gotha-Altenburg"}
+{"qid": "cecadcce0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Alençon", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Alençon", "ans_kg": "Alençon"}
+{"qid": "2f365c81089611ebbd76ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Forty Years", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Forty Years", "ans_kg": ""}
+{"qid": "327a14420baf11ebab90acde48001122", "qtype": "inference", "gold": "Louis X of France", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Louis X of France", "ans_kg": "Louis X of France"}
+{"qid": "82af24340bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Branson, Missouri", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Branson, Missouri", "ans_kg": "Branson, Missouri"}
+{"qid": "330614b80bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Peabody Conservatory", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Peabody Conservatory of Music", "ans_kg": "Peabody Conservatory of Music"}
+{"qid": "c8ecc2800bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Santa Barbara, California", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Santa Barbara, California", "ans_kg": "Santa Barbara, California"}
+{"qid": "a91c363708e711ebbda6ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Maneater Of Hydra", "em_full": 0.0, "em_kg": 0.0, "ans_full": "The Fighting Seabees", "ans_kg": ""}
+{"qid": "39bd87c80bde11eba7f7acde48001122", "qtype": "compositional", "gold": "1969", "em_full": 1.0, "em_kg": 1.0, "ans_full": "1969", "ans_kg": "1969"}
+{"qid": "e084363c0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "January 26, 1955", "em_full": 1.0, "em_kg": 1.0, "ans_full": "January 26, 1955", "ans_kg": "January 26, 1955"}
+{"qid": "ddc7ba4608cd11ebbd93ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Galloping Fish", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Galloping Fish", "ans_kg": ""}
+{"qid": "84d024380bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Hamburg, Germany", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Germany", "ans_kg": "Germany"}
+{"qid": "5b522cbd089711ebbd77ac1f6bf848b6", "qtype": "comparison", "gold": "Marguerite De Navarre", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Marguerite De Navarre", "ans_kg": ""}
+{"qid": "88d450740bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Ekushey Padak", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Bangladesh National Film Awards", "ans_kg": "Bangladesh National Film Awards"}
+{"qid": "5a79e5060bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Tower", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Tower", "ans_kg": "Tower"}
+{"qid": "5fa12b860bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Bogotá", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Bogotá", "ans_kg": "Bogotá"}
+{"qid": "6b8d5a5409b911ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "7d94852a08cb11ebbd92ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Mr. Reeder In Room 13", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Mr. Reeder In Room 13", "ans_kg": ""}
+{"qid": "9219ff74093511ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Contragolpe", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Contragolpe", "ans_kg": ""}
+{"qid": "5b04767e0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "4 January 1790", "em_full": 1.0, "em_kg": 1.0, "ans_full": "4 January 1790", "ans_kg": "4 January 1790"}
+{"qid": "652d8d6608c511ebbd8eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Three Men To Kill", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Three Men To Kill", "ans_kg": ""}
+{"qid": "8da198100bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Père Lachaise Cemetery", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Père Lachaise Cemetery", "ans_kg": "Père Lachaise Cemetery"}
+{"qid": "6c7b27ac0bb011ebab90acde48001122", "qtype": "inference", "gold": "Adolph I", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Adolph I, Duke of Cleves", "ans_kg": "Adolph I, Duke of Cleves"}
+{"qid": "3f8aca640bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Cardross", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Cardross", "ans_kg": "Cardross"}
+{"qid": "e86cef4e0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Munich", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Germany", "ans_kg": "Germany"}
+{"qid": "e15b1fe20baf11ebab90acde48001122", "qtype": "inference", "gold": "Ansegisel", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Ansegisel", "ans_kg": "Ansegisel"}
+{"qid": "cad698fe086311ebbd5eac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 0.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "799ec8c80bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Buenos Aires", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Buenos Aires", "ans_kg": "Buenos Aires"}
+{"qid": "53e18b8c0bb011ebab90acde48001122", "qtype": "inference", "gold": "William Henry Fellowes", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "5407c9d808b711ebbd88ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Clash By Night", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Clash By Night", "ans_kg": ""}
+{"qid": "123d4cf40bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Liverpool", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Liverpool", "ans_kg": "Liverpool"}
+{"qid": "0926667308d011ebbd95ac1f6bf848b6", "qtype": "comparison", "gold": "Benjamin Nash", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Benjamin Nash", "ans_kg": ""}
+{"qid": "65e000ee0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "1947", "em_full": 1.0, "em_kg": 1.0, "ans_full": "1947", "ans_kg": "1947"}
+{"qid": "37a485c308c311ebbd8dac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "d29bc89e094811ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Kind Of Love", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Kind Of Love", "ans_kg": ""}
+{"qid": "8cc029e708c311ebbd8dac1f6bf848b6", "qtype": "comparison", "gold": "Charles Taze Russell", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Charles Taze Russell", "ans_kg": ""}
+{"qid": "4a0422f00bb011ebab90acde48001122", "qtype": "inference", "gold": "Frederick Francis III, Grand Duke of Mecklenburg-Schwerin", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Frederick Francis III, Grand Duke of Mecklenburg-Schwerin", "ans_kg": "Frederick Francis III, Grand Duke of Mecklenburg-Schwerin"}
+{"qid": "f414cc960bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Forest Lawn Memorial Park", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Forest Lawn Memorial Park", "ans_kg": "Forest Lawn Memorial Park"}
+{"qid": "f3c9cb920baf11ebab90acde48001122", "qtype": "inference", "gold": "Drusus Julius Caesar", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Drusus Julius Caesar", "ans_kg": "Drusus Julius Caesar"}
+{"qid": "45cd2d1c08c211ebbd8bac1f6bf848b6", "qtype": "comparison", "gold": "Mercadet", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Mercadet", "ans_kg": ""}
+{"qid": "35e09904086b11ebbd5fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "I Learned It From Father", "em_full": 1.0, "em_kg": 0.0, "ans_full": "I Learned It From Father", "ans_kg": ""}
+{"qid": "69b5d9640bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Kreuth", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Kreuth", "ans_kg": "Kreuth"}
+{"qid": "4ed186f00bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Macedonia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Balabista", "ans_kg": "Balabista"}
+{"qid": "fa3a75300baf11ebab90acde48001122", "qtype": "inference", "gold": "Casimir I of Oświęcim", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Casimir I of Oświęcim", "ans_kg": "Casimir I of Oświęcim"}
+{"qid": "87c2be8808ab11ebbd82ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Them!", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Them!", "ans_kg": ""}
+{"qid": "1bacbdfe0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Kırklareli", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Kırklareli", "ans_kg": "Kırklareli"}
+{"qid": "23f9d9580bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Buenos Aires", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Buenos Aires", "ans_kg": "Buenos Aires"}
+{"qid": "21f924140baf11ebab90acde48001122", "qtype": "inference", "gold": "Honoré IV, Prince of Monaco", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Honoré IV, Prince of Monaco", "ans_kg": "Honoré IV, Prince of Monaco"}
+{"qid": "df13ddf40bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Sasaram", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Farīd Khān", "ans_kg": "Farīd Khān"}
+{"qid": "3d682f700bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "German", "em_full": 0.0, "em_kg": 1.0, "ans_full": "Alemannia", "ans_kg": "Alemannia"}
+{"qid": "e93c07e8084f11ebbd56ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "What Price Hollywood?", "em_full": 1.0, "em_kg": 0.0, "ans_full": "What Price Hollywood?", "ans_kg": ""}
+{"qid": "b60a9798089211ebbd74ac1f6bf848b6", "qtype": "comparison", "gold": "A. V. Aryan", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A. V. Aryan", "ans_kg": ""}
+{"qid": "e0906daa098011ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "Tadbir", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Tadbir", "ans_kg": ""}
+{"qid": "d956416e086711ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Chinese In Paris", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Chinese In Paris", "ans_kg": ""}
+{"qid": "48ba7ee20bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Ariane Ascaride", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Ariane Ascaride", "ans_kg": "Ariane Ascaride"}
+{"qid": "f325411c0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Bouxwiller", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Bouxwiller", "ans_kg": "Bouxwiller"}
+{"qid": "0c0b964c0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Eva-Riitta Siitonen", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Eva-Riitta Siitonen", "ans_kg": "Eva-Riitta Siitonen"}
+{"qid": "d61d801e0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Rudolf Hausner", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Rudolf Hausner", "ans_kg": "Rudolf Hausner"}
+{"qid": "a816c326089411ebbd75ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 0.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "1f715224089a11ebbd77ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Star Chamber", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Star Chamber", "ans_kg": ""}
+{"qid": "ad8fdd6c08b511ebbd88ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Swarg Narak", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Swarg Narak", "ans_kg": ""}
+{"qid": "e3333830088111ebbd6dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Housefull 2", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Housefull 2", "ans_kg": ""}
+{"qid": "fa08f65f08b911ebbd88ac1f6bf848b6", "qtype": "comparison", "gold": "Maalgudi Days", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Maalgudi Days", "ans_kg": ""}
+{"qid": "619580300bb011ebab90acde48001122", "qtype": "inference", "gold": "John George I, Duke of Saxe-Eisenach", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Johannetta of Sayn-Wittgenstein", "ans_kg": "Johannetta of Sayn-Wittgenstein"}
+{"qid": "4165dd540bde11eba7f7acde48001122", "qtype": "compositional", "gold": "China University of Political Science and Law", "em_full": 1.0, "em_kg": 1.0, "ans_full": "China University of Political Science and Law", "ans_kg": "China University of Political Science and Law"}
+{"qid": "740e162f08cb11ebbd92ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Rhythm In The Clouds", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Rhythm In The Clouds", "ans_kg": ""}
+{"qid": "0cc593140bde11eba7f7acde48001122", "qtype": "compositional", "gold": "KV35", "em_full": 1.0, "em_kg": 1.0, "ans_full": "KV35", "ans_kg": "KV35"}
+{"qid": "e1b201da0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Coimbra", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Coimbra", "ans_kg": "Coimbra"}
+{"qid": "48b07de00bb011ebab90acde48001122", "qtype": "inference", "gold": "Frederick Francis I, Grand Duke of Mecklenburg-Schwerin", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Frederick Francis I, Grand Duke of Mecklenburg-Schwerin", "ans_kg": "Frederick Francis I, Grand Duke of Mecklenburg-Schwerin"}
+{"qid": "bd4901b0085e11ebbd5cac1f6bf848b6", "qtype": "comparison", "gold": "Lydia Knott", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "bb5b1ade0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Amman", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Amman", "ans_kg": "Amman"}
+{"qid": "a7b05294088a11ebbd6fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Gentle Sex", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Gentle Sex", "ans_kg": ""}
+{"qid": "d61d3fd20bd911eba7f7acde48001122", "qtype": "compositional", "gold": "New York", "em_full": 1.0, "em_kg": 1.0, "ans_full": "New York", "ans_kg": "New York"}
+{"qid": "16ef62f20bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Great Britain", "em_full": 1.0, "em_kg": 1.0, "ans_full": "British", "ans_kg": "British"}
+{"qid": "709430f20bda11eba7f7acde48001122", "qtype": "compositional", "gold": "America", "em_full": 1.0, "em_kg": 1.0, "ans_full": "America", "ans_kg": "America"}
+{"qid": "6de887fc0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Karnataka", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Karnataka", "ans_kg": "Karnataka"}
+{"qid": "ca3fdcde0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Öland", "em_full": 1.0, "em_kg": 1.0, "ans_full": "battle of Öland", "ans_kg": "Kronan"}
+{"qid": "45a190120bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Reykjavík", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Reykjavík", "ans_kg": "Reykjavík"}
+{"qid": "374844b20baf11ebab90acde48001122", "qtype": "inference", "gold": "Adalbert I, Margrave of Tuscany", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Adalbert I, Margrave of Tuscany", "ans_kg": "Adalbert I, Margrave of Tuscany"}
+{"qid": "e8b086280bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Indian", "em_full": 1.0, "em_kg": 1.0, "ans_full": "India", "ans_kg": "India"}
+{"qid": "9ba526540bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Liria Palace", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Liria Palace", "ans_kg": "Liria Palace"}
+{"qid": "ac354ea00baf11ebab90acde48001122", "qtype": "inference", "gold": "Louise of Mecklenburg-Güstrow", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Charlotte Amalie of Hesse-Kassel", "ans_kg": "Charlotte Amalie of Hesse-Kassel"}
+{"qid": "6f0a15860bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Tony Award for Best Actress in a Musical", "em_full": 1.0, "em_kg": 1.0, "ans_full": "2000 Tony Award for Best Actress in a Musical", "ans_kg": "2000 Tony Award for Best Actress in a Musical"}
+{"qid": "84b83b0508c511ebbd8eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "El Túnel 6", "em_full": 1.0, "em_kg": 0.0, "ans_full": "El Túnel 6", "ans_kg": ""}
+{"qid": "2c7d1dd00bde11eba7f7acde48001122", "qtype": "compositional", "gold": "American", "em_full": 1.0, "em_kg": 1.0, "ans_full": "American", "ans_kg": "American"}
+{"qid": "1dfac4a9084e11ebbd56ac1f6bf848b6", "qtype": "comparison", "gold": "Rocky'S Knife", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Rocky'S Knife", "ans_kg": ""}
+{"qid": "4d2f930608c711ebbd91ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Return Of Halleluja", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Return Of Halleluja", "ans_kg": ""}
+{"qid": "a06475340bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Panthéon", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Panthéon", "ans_kg": "Panthéon"}
+{"qid": "23ae34720bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Villupuram", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "4c1772720bb011ebab90acde48001122", "qtype": "inference", "gold": "Charles I of Austria", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Charles I of Austria", "ans_kg": "Charles I of Austria"}
+{"qid": "f3a0ade8087611ebbd67ac1f6bf848b6", "qtype": "comparison", "gold": "Gustav Philipp Mörl", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "a70f3a840bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "April 23, 1716", "em_full": 1.0, "em_kg": 1.0, "ans_full": "April 23, 1716", "ans_kg": "April 23, 1716"}
+{"qid": "cb17907f086411ebbd5eac1f6bf848b6", "qtype": "comparison", "gold": "George Grenfell-Baines", "em_full": 1.0, "em_kg": 0.0, "ans_full": "George Grenfell-Baines", "ans_kg": ""}
+{"qid": "483a00fd08a611ebbd7eac1f6bf848b6", "qtype": "comparison", "gold": "François Missoffe", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "21a3b9fa0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "1 August 10", "em_full": 1.0, "em_kg": 1.0, "ans_full": "1 August 10 BC", "ans_kg": "1 August 10 BC"}
+{"qid": "e1f5df1208a011ebbd78ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Hunger For Love", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Hunger For Love", "ans_kg": ""}
+{"qid": "f5836c51085211ebbd58ac1f6bf848b6", "qtype": "comparison", "gold": "João De Aquino", "em_full": 1.0, "em_kg": 0.0, "ans_full": "João De Aquino", "ans_kg": ""}
+{"qid": "6ea8eab8090111ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "00c2089e089911ebbd77ac1f6bf848b6", "qtype": "comparison", "gold": "Michael Hagan", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Michael Hagan", "ans_kg": ""}
+{"qid": "4b145f0a0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "New York", "em_full": 1.0, "em_kg": 1.0, "ans_full": "New York", "ans_kg": "New York"}
+{"qid": "a603e82f092611ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "It'S Never Too Late To Mend", "em_full": 1.0, "em_kg": 0.0, "ans_full": "It'S Never Too Late To Mend", "ans_kg": ""}
+{"qid": "cd1dfa560bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Käthe von Nagy", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Käthe von Nagy", "ans_kg": "Käthe von Nagy"}
+{"qid": "f3fb7e0708b411ebbd88ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "I'Ll Take Sweden", "em_full": 1.0, "em_kg": 0.0, "ans_full": "I'Ll Take Sweden", "ans_kg": ""}
+{"qid": "57eb21ba0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Los Angeles County", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Los Angeles County", "ans_kg": "Los Angeles County"}
+{"qid": "0d77cf5a0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Taiyuan", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "96b7c1a60bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Palencia", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Palencia", "ans_kg": "Palencia"}
+{"qid": "e33d85f00bd911eba7f7acde48001122", "qtype": "compositional", "gold": "San Diego State University", "em_full": 1.0, "em_kg": 1.0, "ans_full": "San Diego State University", "ans_kg": "San Diego State University"}
+{"qid": "2357718a088f11ebbd72ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Power Of A Lie", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Power Of A Lie", "ans_kg": ""}
+{"qid": "247f29b00bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Harvard", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Harvard", "ans_kg": "Harvard"}
+{"qid": "1bae0cd6088111ebbd6dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Anand Ashram", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Anand Ashram", "ans_kg": ""}
+{"qid": "4f6bc4a20bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "United Nations", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Arab League", "ans_kg": "Arab League"}
+{"qid": "d3493f98086611ebbd5eac1f6bf848b6", "qtype": "comparison", "gold": "Jim Sterling", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Jim Sterling", "ans_kg": ""}
+{"qid": "2ad285a7087811ebbd67ac1f6bf848b6", "qtype": "comparison", "gold": "Vicente Costa", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Vicente Costa", "ans_kg": ""}
+{"qid": "83b32479087811ebbd67ac1f6bf848b6", "qtype": "comparison", "gold": "Marie-Eugène De L'Enfant-Jésus", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Marie-Eugène De L'Enfant-Jésus", "ans_kg": ""}
+{"qid": "1c8a39d20bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Samos", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Samos", "ans_kg": "Samos"}
+{"qid": "ab42b5c0085111ebbd58ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Shootin' For Love", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Shootin' For Love", "ans_kg": ""}
+{"qid": "ffc9a84108da11ebbd9cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Panam Paduthum Padu", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Panam Paduthum Padu", "ans_kg": ""}
+{"qid": "b56bf714088311ebbd6dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "a6ecf1040bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "America", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Scottish", "ans_kg": "Scottish"}
+{"qid": "b9329b0b08ce11ebbd94ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Sunday'S Illness", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Sunday'S Illness", "ans_kg": ""}
+{"qid": "3cfe44540bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Shanghai", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "22d0830d087911ebbd67ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Laughing Heirs", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Laughing Heirs", "ans_kg": ""}
+{"qid": "057f68740bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Volker Schlöndorff", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Volker Schlöndorff", "ans_kg": "Volker Schlöndorff"}
+{"qid": "812d167e0bb011ebab90acde48001122", "qtype": "inference", "gold": "Thomas de Beauchamp", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Thomas de Beauchamp", "ans_kg": "Thomas de Beauchamp"}
+{"qid": "895740ae0bb011ebab90acde48001122", "qtype": "inference", "gold": "Elizabeth Willoughby", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Elizabeth Willoughby", "ans_kg": "Elizabeth Willoughby"}
+{"qid": "be9369c80bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Georgia", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "692515880bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Northern Ireland", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Northern Ireland", "ans_kg": "Northern Ireland"}
+{"qid": "422bf7bc087011ebbd62ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Hellboy Ii: The Golden Army", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Bhavesh Joshi Superhero", "ans_kg": ""}
+{"qid": "eb71840a08bf11ebbd8aac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Tom Mix In Arabia", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Tom Mix In Arabia", "ans_kg": ""}
+{"qid": "73165fb60bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Ottoman Empire", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Ottoman Empire", "ans_kg": "Ottoman Empire"}
+{"qid": "57e24dd60bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Austria", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Austria", "ans_kg": "Austria"}
+{"qid": "2ed1a68c0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Wolverhampton", "em_full": 0.0, "em_kg": 0.0, "ans_full": "England", "ans_kg": "England"}
+{"qid": "429615320bb011ebab90acde48001122", "qtype": "inference", "gold": "Jean de Laval", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Jean de Laval", "ans_kg": "Jean de Laval"}
+{"qid": "63d6efd308a911ebbd80ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Forelsket I København", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Forelsket I København", "ans_kg": ""}
+{"qid": "36576698096b11ebbdafac1f6bf848b6", "qtype": "comparison", "gold": "Requiem For A Dream", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Requiem For A Dream", "ans_kg": ""}
+{"qid": "6a53eb53089b11ebbd78ac1f6bf848b6", "qtype": "comparison", "gold": "Geraldo Vandré", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Geraldo Vandré", "ans_kg": ""}
+{"qid": "aabd2f90088d11ebbd70ac1f6bf848b6", "qtype": "comparison", "gold": "Lo Hsiao-Ting", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Lo Hsiao-Ting", "ans_kg": ""}
+{"qid": "bc6ac3f7095511ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Sunset In Naples", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Sunset In Naples", "ans_kg": ""}
+{"qid": "c54c75a208db11ebbd9cac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "1a344858086711ebbd5eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Spy Today, Die Tomorrow", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Spy Today, Die Tomorrow", "ans_kg": ""}
+{"qid": "882b017d089811ebbd77ac1f6bf848b6", "qtype": "comparison", "gold": "Marco Donadel", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Marco Donadel", "ans_kg": ""}
+{"qid": "9494fa760bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Reykjavík", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Reykjavík", "ans_kg": "Reykjavík"}
+{"qid": "4aee95dc0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "New York", "em_full": 1.0, "em_kg": 1.0, "ans_full": "New York", "ans_kg": "New York"}
+{"qid": "19ab7c2a0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "San Antonio", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "66f6f0e60baf11ebab90acde48001122", "qtype": "inference", "gold": "Theodora", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Theodora", "ans_kg": "Theodora"}
+{"qid": "aced599e08c811ebbd92ac1f6bf848b6", "qtype": "comparison", "gold": "Lay The Favorite", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Lay The Favorite", "ans_kg": ""}
+{"qid": "6faf10f40bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Indian", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "9f00dfe2089411ebbd75ac1f6bf848b6", "qtype": "comparison", "gold": "Dean Evans", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Dean Evans", "ans_kg": ""}
+{"qid": "6be347940baf11ebab90acde48001122", "qtype": "inference", "gold": "Mihnea Turcitul", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Mihnea Turcitul", "ans_kg": "Mihnea Turcitul"}
+{"qid": "c55aecfe08ae11ebbd83ac1f6bf848b6", "qtype": "comparison", "gold": "Jenny Algelid-Bengtsson", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Jenny Algelid-Bengtsson", "ans_kg": ""}
+{"qid": "d4f53b200baf11ebab90acde48001122", "qtype": "inference", "gold": "Victor de Broglie", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Achille-Victor, Duc de Broglie", "ans_kg": "Achille-Victor, Duc de Broglie"}
+{"qid": "680e2568089d11ebbd78ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Face In The Rain", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Face In The Rain", "ans_kg": ""}
+{"qid": "4faf4b760bb011ebab90acde48001122", "qtype": "inference", "gold": "Louise d'Aumont", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Louise d'Aumont", "ans_kg": "Louise d'Aumont"}
+{"qid": "07f908b20bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Moscow", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Moscow", "ans_kg": "Moscow"}
+{"qid": "5b8ff9cc08d111ebbd95ac1f6bf848b6", "qtype": "comparison", "gold": "The Pride And The Passion", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Pride And The Passion", "ans_kg": ""}
+{"qid": "ea3c4b2e08ce11ebbd94ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "1b99cbbc0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "London", "em_full": 1.0, "em_kg": 1.0, "ans_full": "London", "ans_kg": "London"}
+{"qid": "429cb2db087611ebbd67ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Day Of The Badman", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Day Of The Badman", "ans_kg": ""}
+{"qid": "90934fd908dc11ebbd9cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Kiladigalu", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Kiladigalu", "ans_kg": ""}
+{"qid": "b5dfb818089011ebbd72ac1f6bf848b6", "qtype": "comparison", "gold": "A Nightmare On Elm Street 4: The Dream Master", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Nightmare On Elm Street 4: The Dream Master", "ans_kg": ""}
+{"qid": "8603b4e008a511ebbd7dac1f6bf848b6", "qtype": "comparison", "gold": "The Greatest Thing In Life", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Greatest Thing In Life", "ans_kg": ""}
+{"qid": "5965f45d089b11ebbd78ac1f6bf848b6", "qtype": "comparison", "gold": "Samson Occom", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Samson Occom", "ans_kg": ""}
+{"qid": "648a5df20baf11ebab90acde48001122", "qtype": "inference", "gold": "Sophia of Rheineck", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Sophia of Rheineck", "ans_kg": "Sophia of Rheineck"}
+{"qid": "801915340bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Plainfield", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Plainfield, New Jersey", "ans_kg": "Plainfield, New Jersey"}
+{"qid": "bd058dbd08fd11ebbdadac1f6bf848b6", "qtype": "comparison", "gold": "Amiga World", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Amiga World", "ans_kg": ""}
+{"qid": "5bdf178208e011ebbda1ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Murderer In The Fog", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Murderer In The Fog", "ans_kg": ""}
+{"qid": "bd8cb9320bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Hollywood", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Hollywood", "ans_kg": "Hollywood"}
+{"qid": "01dc5ca0086c11ebbd60ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "34ffaab408cc11ebbd93ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Bride Came C.O.D.", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Bride Came C.O.D.", "ans_kg": ""}
+{"qid": "8efdf71808af11ebbd83ac1f6bf848b6", "qtype": "comparison", "gold": "István Ujhelyi", "em_full": 1.0, "em_kg": 0.0, "ans_full": "István Ujhelyi", "ans_kg": ""}
+{"qid": "f5b3194a08da11ebbd9cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Miracle Of Marcelino", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Miracle Of Marcelino", "ans_kg": ""}
+{"qid": "1c0a565008c711ebbd91ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Seasons Of Our Love", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Seasons Of Our Love", "ans_kg": ""}
+{"qid": "9ec332a00baf11ebab90acde48001122", "qtype": "inference", "gold": "Henry I of Navarre", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Henry I of Navarre", "ans_kg": "Henry I of Navarre"}
+{"qid": "7e815a440bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Chris Pérez", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Chris Pérez", "ans_kg": "Chris Pérez"}
+{"qid": "04a065a60bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Topeka", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Topeka", "ans_kg": "Topeka"}
+{"qid": "db048ac408cc11ebbd93ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "On A Half Clear Morning", "em_full": 1.0, "em_kg": 0.0, "ans_full": "On A Half Clear Morning", "ans_kg": ""}
+{"qid": "18a5ef800bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Florence, Italy", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Florence", "ans_kg": "Florence"}
+{"qid": "d56b4352086111ebbd5dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "An Ache In Every Stake", "em_full": 1.0, "em_kg": 0.0, "ans_full": "An Ache In Every Stake", "ans_kg": ""}
+{"qid": "61e5f936086d11ebbd62ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Thunder In The Night", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Thunder In The Night", "ans_kg": ""}
+{"qid": "edfc5c27087011ebbd63ac1f6bf848b6", "qtype": "comparison", "gold": "Jack Mildren", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Jack Mildren", "ans_kg": ""}
+{"qid": "94f3674008da11ebbd9cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Amsterdam Kill", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Amsterdam Kill", "ans_kg": ""}
+{"qid": "ace961ec0baf11ebab90acde48001122", "qtype": "inference", "gold": "Khentkaus II", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "e07a39e80bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Roman", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "3654974a08df11ebbda0ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Rise And Rise Of Michael Rimmer", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Rise And Rise Of Michael Rimmer", "ans_kg": ""}
+{"qid": "b61f7c280bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Parkinson's disease", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "3516966008af11ebbd83ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "A Mother Of Men", "em_full": 1.0, "em_kg": 0.0, "ans_full": "A Mother Of Men", "ans_kg": ""}
+{"qid": "147c6e160bde11eba7f7acde48001122", "qtype": "compositional", "gold": "29 March 1807", "em_full": 1.0, "em_kg": 1.0, "ans_full": "29 March 1807", "ans_kg": "29 March 1807"}
+{"qid": "49637d220bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Chuck Stone", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Chuck Stone", "ans_kg": "Chuck Stone"}
+{"qid": "08bc79d60bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Wellington", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Wellington", "ans_kg": "Wellington"}
+{"qid": "57eba38e0bb011ebab90acde48001122", "qtype": "inference", "gold": "Frederick Louis", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Frederick Louis", "ans_kg": "Frederick Louis"}
+{"qid": "b7af3ede0bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Washington and Lee University", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Army of Northern Virginia", "ans_kg": "Army of Northern Virginia"}
+{"qid": "61b3b8820bda11eba7f7acde48001122", "qtype": "compositional", "gold": "People's Artist of the RSFSR", "em_full": 1.0, "em_kg": 1.0, "ans_full": "People's Artist of the RSFSR", "ans_kg": "People's Artist of the RSFSR"}
+{"qid": "218609020bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "British", "em_full": 1.0, "em_kg": 1.0, "ans_full": "British", "ans_kg": "British"}
+{"qid": "df99f4120bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Munich Waldfriedhof", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Munich Waldfriedhof", "ans_kg": "Munich Waldfriedhof"}
+{"qid": "52255c88098211ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "30abcf4e08de11ebbd9eac1f6bf848b6", "qtype": "bridge_comparison", "gold": "By The Light Of A Star", "em_full": 1.0, "em_kg": 0.0, "ans_full": "By The Light Of A Star", "ans_kg": ""}
+{"qid": "a399ae6608e011ebbda2ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "4bff11db08ab11ebbd82ac1f6bf848b6", "qtype": "comparison", "gold": "Sri Dharmaloka College", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Sri Dharmaloka College", "ans_kg": ""}
+{"qid": "2eaa7d9c0bb011ebab90acde48001122", "qtype": "inference", "gold": "Constantius Chlorus", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Constantius Chlorus", "ans_kg": "Constantius Chlorus"}
+{"qid": "285016800bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Maureen O'Sullivan", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Maureen O'Sullivan", "ans_kg": "Maureen O'Sullivan"}
+{"qid": "252694580bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Luxembourg", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "02428f7e0bb011ebab90acde48001122", "qtype": "inference", "gold": "Cecile of France", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Cecile of France", "ans_kg": "Cecile of France"}
+{"qid": "21ec1e0e0baf11ebab90acde48001122", "qtype": "inference", "gold": "Henrietta Maria of France", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Henrietta Maria of France", "ans_kg": "Henrietta Maria of France"}
+{"qid": "8dc985120bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Kaster", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Kaster", "ans_kg": "Kaster"}
+{"qid": "29bd8c0c0bb011ebab90acde48001122", "qtype": "inference", "gold": "Robert de Ferrers, 2nd Earl of Derby", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Robert de Ferrers, 2nd Earl of Derby", "ans_kg": "Robert de Ferrers, 2nd Earl of Derby"}
+{"qid": "ee3233920bda11eba7f7acde48001122", "qtype": "compositional", "gold": "1397", "em_full": 1.0, "em_kg": 1.0, "ans_full": "1397", "ans_kg": "1397"}
+{"qid": "3f2eb0120baf11ebab90acde48001122", "qtype": "inference", "gold": "Henry Beaufort", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Henry Beaufort, 3rd Duke of Somerset", "ans_kg": "Henry Beaufort, 3rd Duke of Somerset"}
+{"qid": "59ecc1a908c811ebbd91ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "462bb642099211ebbdb0ac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "c5d56fe60bd911eba7f7acde48001122", "qtype": "compositional", "gold": "15 August 1876", "em_full": 1.0, "em_kg": 1.0, "ans_full": "15 August 1876", "ans_kg": "15 August 1876"}
+{"qid": "b963389a092911ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Freaked", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "c811e4200bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Kyrgyzstan", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Sokuluk District", "ans_kg": "Sokuluk District"}
+{"qid": "a4f54a640baf11ebab90acde48001122", "qtype": "inference", "gold": "Ferdinand I", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Ferdinand I", "ans_kg": "Ferdinand I"}
+{"qid": "1e1d8778088e11ebbd70ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Countess Died Of Laughter", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Countess Died Of Laughter", "ans_kg": ""}
+{"qid": "3a47b9960bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Père Lachaise Cemetery", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Père Lachaise Cemetery", "ans_kg": "Père Lachaise Cemetery"}
+{"qid": "4b443b0e0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Hiroshima", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Hiroshima", "ans_kg": "Hiroshima"}
+{"qid": "5569eb4e0baf11ebab90acde48001122", "qtype": "inference", "gold": "Marie d'Agoult", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Marie d'Agoult", "ans_kg": "Marie d'Agoult"}
+{"qid": "67aaa1940bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "United Kingdom", "em_full": 1.0, "em_kg": 1.0, "ans_full": "United Kingdom", "ans_kg": "United Kingdom"}
+{"qid": "e50c35fa0bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Salsomaggiore Terme", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Salsomaggiore Terme", "ans_kg": "Salsomaggiore Terme"}
+{"qid": "fafcb35d089e11ebbd78ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "47747f5408bc11ebbd88ac1f6bf848b6", "qtype": "comparison", "gold": "William L. Holland", "em_full": 1.0, "em_kg": 0.0, "ans_full": "William L. Holland", "ans_kg": ""}
+{"qid": "0a9f880a0bda11eba7f7acde48001122", "qtype": "compositional", "gold": "Jean Harlow", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Jean Harlow", "ans_kg": "Jean Harlow"}
+{"qid": "64c134bc08b211ebbd85ac1f6bf848b6", "qtype": "comparison", "gold": "The Devil'S Rock", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Devil'S Rock", "ans_kg": ""}
+{"qid": "26351014096711ebbdafac1f6bf848b6", "qtype": "comparison", "gold": "My Favourite Fabric", "em_full": 1.0, "em_kg": 0.0, "ans_full": "My Favourite Fabric", "ans_kg": ""}
+{"qid": "7ebeb03c08e511ebbda4ac1f6bf848b6", "qtype": "comparison", "gold": "Allen George Newman", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Allen George Newman", "ans_kg": ""}
+{"qid": "cd59a6660bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "England", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Norman", "ans_kg": "Norman"}
+{"qid": "1732aeb80bde11eba7f7acde48001122", "qtype": "compositional", "gold": "New York", "em_full": 1.0, "em_kg": 1.0, "ans_full": "New York", "ans_kg": "New York"}
+{"qid": "6a6bc12208a611ebbd7fac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Pacific Rendezvous", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Pacific Rendezvous", "ans_kg": ""}
+{"qid": "fdc32c6608a211ebbd7bac1f6bf848b6", "qtype": "comparison", "gold": "Bogdan Țăruș", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Bogdan Țăruș", "ans_kg": ""}
+{"qid": "fbc3b82c0bae11ebab90acde48001122", "qtype": "inference", "gold": "Philip III of France", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Philip III of France", "ans_kg": "Philip III of France"}
+{"qid": "2ec211d7086911ebbd5eac1f6bf848b6", "qtype": "comparison", "gold": "John Duncan Macfarlane", "em_full": 1.0, "em_kg": 0.0, "ans_full": "John Duncan Macfarlane", "ans_kg": ""}
+{"qid": "8c232c6208e211ebbda4ac1f6bf848b6", "qtype": "comparison", "gold": "Ángel De La Torre", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Ángel De La Torre", "ans_kg": ""}
+{"qid": "6a76a6b60bb011ebab90acde48001122", "qtype": "inference", "gold": "William, Duke of Nassau", "em_full": 1.0, "em_kg": 1.0, "ans_full": "William, Duke of Nassau", "ans_kg": "William, Duke of Nassau"}
+{"qid": "c9e655000bd911eba7f7acde48001122", "qtype": "compositional", "gold": "23 January 1862", "em_full": 1.0, "em_kg": 1.0, "ans_full": "23 January 1862", "ans_kg": "23 January 1862"}
+{"qid": "e39dc22e095f11ebbdafac1f6bf848b6", "qtype": "comparison", "gold": "Five Of A Kind", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Five Of A Kind", "ans_kg": ""}
+{"qid": "972eef2a0bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Ozzy", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Ozzy", "ans_kg": "Ozzy"}
+{"qid": "2205f1a2085911ebbd5bac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Per Amore... Per Magia...", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Per Amore... Per Magia...", "ans_kg": ""}
+{"qid": "f37e7ae0088d11ebbd70ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Affairs Of Martha", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Affairs Of Martha", "ans_kg": ""}
+{"qid": "122f7ba408a411ebbd7cac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Ada Apa Dengan Cinta?", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Ada Apa Dengan Cinta?", "ans_kg": ""}
+{"qid": "7683f0f20bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Hungarian", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Kingdom of Hungary", "ans_kg": "Kingdom of Hungary"}
+{"qid": "a8f3ff980bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Tiflis", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "e88629000bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "6 September 1868", "em_full": 1.0, "em_kg": 1.0, "ans_full": "6 September 1868", "ans_kg": "6 September 1868"}
+{"qid": "8522d9b2092011ebbdaeac1f6bf848b6", "qtype": "comparison", "gold": "Cheppave Chirugali", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Cheppave Chirugali", "ans_kg": ""}
+{"qid": "fa3d4e360bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Rome", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Rome", "ans_kg": "Rome"}
+{"qid": "fc0370920baf11ebab90acde48001122", "qtype": "inference", "gold": "Lucy Mervyn", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Lucy Mervyn", "ans_kg": "Lucy Mervyn"}
+{"qid": "b2a8d7b60bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Northern Ireland", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Northern Ireland", "ans_kg": "Northern Ireland"}
+{"qid": "d9a5f6ae08ae11ebbd83ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "The Land Before Time Ix: Journey To Big Water", "em_full": 1.0, "em_kg": 0.0, "ans_full": "The Land Before Time Ix: Journey To Big Water", "ans_kg": ""}
+{"qid": "6eadfddc0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "New York", "em_full": 1.0, "em_kg": 1.0, "ans_full": "New York City", "ans_kg": "New York City"}
+{"qid": "653dfa8f08f211ebbdaaac1f6bf848b6", "qtype": "comparison", "gold": "Stephen Jurika", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "c6413a3e088011ebbd6dac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "0f9457e80bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Oklahoma City, Oklahoma", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Oklahoma City, Oklahoma", "ans_kg": "Oklahoma City, Oklahoma"}
+{"qid": "f78d85300bae11ebab90acde48001122", "qtype": "inference", "gold": "James Butler, 3rd Earl of Ormond", "em_full": 1.0, "em_kg": 1.0, "ans_full": "James Butler, 3rd Earl of Ormond", "ans_kg": "James Butler, 3rd Earl of Ormond"}
+{"qid": "8f4ad680089d11ebbd78ac1f6bf848b6", "qtype": "comparison", "gold": "Johan Jureskog", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Johan Jureskog", "ans_kg": ""}
+{"qid": "28bbe1600bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Dombås, Norway", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Dombås", "ans_kg": "Dombås"}
+{"qid": "5574c98c087711ebbd67ac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "9bdf26a0085a11ebbd5cac1f6bf848b6", "qtype": "comparison", "gold": "Neil Lloyd Macky", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "4c0e9cbe0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Martaban", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "2e30cd860bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Tübingen", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Tübingen", "ans_kg": "Tübingen"}
+{"qid": "e4a48f9408c111ebbd8bac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Král Ulice", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "0f64620c08dd11ebbd9dac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Amelia Lópes O'Neill", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Amelia Lópes O'Neill", "ans_kg": ""}
+{"qid": "bac25d8308a311ebbd7cac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 0.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "d5b6ea5c0bd911eba7f7acde48001122", "qtype": "compositional", "gold": "Piya Sengupta", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Piya Sengupta", "ans_kg": "Piya Sengupta"}
+{"qid": "170b21e60bb011ebab90acde48001122", "qtype": "inference", "gold": "John the Baptist", "em_full": 1.0, "em_kg": 1.0, "ans_full": "John the Baptist", "ans_kg": "John the Baptist"}
+{"qid": "b90556ce08c711ebbd91ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "First-Year Student", "em_full": 1.0, "em_kg": 0.0, "ans_full": "First-Year Student", "ans_kg": ""}
+{"qid": "5c7bfec8084d11ebbd56ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Appointment With Murder", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Appointment With Murder", "ans_kg": ""}
+{"qid": "b40073360bdb11eba7f7acde48001122", "qtype": "compositional", "gold": "Venezuelan", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Venezuela", "ans_kg": "Venezuela"}
+{"qid": "14cab6da08f611ebbdaaac1f6bf848b6", "qtype": "comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "0f15e3e40bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Santa Monica, California", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Santa Monica, California", "ans_kg": "Santa Monica, California"}
+{"qid": "a23f5a1b087d11ebbd6bac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Partners Three", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Partners Three", "ans_kg": ""}
+{"qid": "082dd41a0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Trinity College, Oxford", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Trinity College, Oxford", "ans_kg": "Trinity College, Oxford"}
+{"qid": "dd1995e40baf11ebab90acde48001122", "qtype": "inference", "gold": "Mahaut de Châtillon", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Mahaut de Châtillon", "ans_kg": "Mahaut de Châtillon"}
+{"qid": "8fd7bd3c0bb011ebab90acde48001122", "qtype": "inference", "gold": "Oshere", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Æthelred of Mercia", "ans_kg": "Æthelred of Mercia"}
+{"qid": "113cba620bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Vienna", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Vienna", "ans_kg": "Vienna"}
+{"qid": "6c9b4c03086911ebbd5eac1f6bf848b6", "qtype": "comparison", "gold": "no", "em_full": 1.0, "em_kg": 0.0, "ans_full": "no", "ans_kg": ""}
+{"qid": "49ea60960bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Santa Barbara", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Santa Barbara", "ans_kg": "Santa Barbara"}
+{"qid": "4051aa760bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "2 July 1953", "em_full": 1.0, "em_kg": 1.0, "ans_full": "2 July 1953", "ans_kg": "2 July 1953"}
+{"qid": "3252f09908c511ebbd8eac1f6bf848b6", "qtype": "comparison", "gold": "Emilia Bayer", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Emilia Bayer", "ans_kg": ""}
+{"qid": "72b6fb5a08ae11ebbd83ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Racing Lady", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Racing Lady", "ans_kg": ""}
+{"qid": "0a3dccd00bdc11eba7f7acde48001122", "qtype": "compositional", "gold": "Celle", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Celle", "ans_kg": "Celle"}
+{"qid": "0429e4da0bde11eba7f7acde48001122", "qtype": "compositional", "gold": "Temple University", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Cardinal O'Hara High School", "ans_kg": "Cardinal O'Hara High School"}
+{"qid": "ad9a2b6e085111ebbd58ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Betrayal From The East", "em_full": 1.0, "em_kg": 0.0, "ans_full": "Betrayal From The East", "ans_kg": ""}
+{"qid": "29bff6c20bb011ebab90acde48001122", "qtype": "inference", "gold": "Frederick", "em_full": 0.0, "em_kg": 0.0, "ans_full": "", "ans_kg": ""}
+{"qid": "5b008f3a08d111ebbd95ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "yes", "em_full": 1.0, "em_kg": 0.0, "ans_full": "yes", "ans_kg": ""}
+{"qid": "25beed3a08e011ebbda1ac1f6bf848b6", "qtype": "bridge_comparison", "gold": "Husmandstøsen", "em_full": 0.0, "em_kg": 0.0, "ans_full": "Moonlight And Pretzels", "ans_kg": ""}
+{"qid": "5f5897fe0baf11ebab90acde48001122", "qtype": "inference", "gold": "Stanisław Leszczyński", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Stanisław Leszczyński", "ans_kg": "Stanisław Leszczyński"}
+{"qid": "ca74cee20bda11eba7f7acde48001122", "qtype": "compositional", "gold": "New York", "em_full": 1.0, "em_kg": 1.0, "ans_full": "New York", "ans_kg": "New York"}
+{"qid": "48b242c40bb011ebab90acde48001122", "qtype": "inference", "gold": "Newel Knight", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Newel Knight", "ans_kg": "Newel Knight"}
+{"qid": "272e7aa00bb011ebab90acde48001122", "qtype": "inference", "gold": "Bungeni Zwelidumile Sigcawu", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Bungeni Zwelidumile Sigcawu", "ans_kg": "Bungeni Zwelidumile Sigcawu"}
+{"qid": "8c2d83600bdd11eba7f7acde48001122", "qtype": "compositional", "gold": "Nashville", "em_full": 1.0, "em_kg": 1.0, "ans_full": "Nashville", "ans_kg": "Nashville"}

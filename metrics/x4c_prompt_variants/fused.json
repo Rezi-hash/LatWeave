@@ -1,0 +1,61 @@
+{
+ "n": 400,
+ "per_arm": {
+  "sql_v1": 0.57,
+  "sql_v2": 0.2775,
+  "sql_v3": 0.5725,
+  "prog_v1": 0.705,
+  "prog_v2": 0.3625,
+  "prog_v3": 0.565
+ },
+ "strongest_of_k": {
+  "sql": 0.7575,
+  "prog": 0.765
+ },
+ "union": {
+  "protocol_em": 0.82,
+  "label": "SQL v1-v3 union program v1-v3 (two languages, six configurations)",
+  "mcnemar_protocol": {
+   "lw_only": 32,
+   "arm_only": 19,
+   "p_exact": 0.09191454981585423
+  }
+ },
+ "union_three_languages": {
+  "protocol_em": 0.83,
+  "official_em": 0.7825,
+  "label": "SQL v1-v3 union program v1-v3 union SPARQL v1 (seven configurations)",
+  "mcnemar_protocol": {
+   "lw_only": 28,
+   "arm_only": 19,
+   "p_exact": 0.243
+  },
+  "mcnemar_official": {
+   "lw_only": 27,
+   "arm_only": 23,
+   "p_exact": 0.672
+  }
+ },
+ "latweave_same_subset": {
+  "protocol_em": 0.8525,
+  "official_em": 0.7925
+ },
+ "mcnemar": {
+  "vs_sql_strongest": {
+   "lw_only": 50,
+   "arm_only": 12,
+   "p_exact": 1.2143807700186297e-06
+  },
+  "vs_prog_strongest": {
+   "lw_only": 52,
+   "arm_only": 17,
+   "p_exact": 2.9304321745456655e-05
+  },
+  "vs_union_strongest": {
+   "lw_only": 32,
+   "arm_only": 19,
+   "p_exact": 0.09191454981585423
+  }
+ },
+ "v2_dim_resolved": "343/400"
+}

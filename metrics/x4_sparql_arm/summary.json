@@ -1,0 +1,23 @@
+{
+ "experiment": "X4b Text-to-SPARQL arm (81vi W1/Q1, same facts / same scorer as X4)",
+ "n": 1258,
+ "date": "2026-12-17",
+ "variants": [
+  "v1"
+ ],
+ "wall_s": 694.0,
+ "arms": {
+  "v1": {
+   "official_em": 0.252,
+   "protocol_em": 0.3005,
+   "protocol_f1": 0.3413,
+   "exec_ok": 531,
+   "status_dist": {
+    "empty": 726,
+    "ok": 531,
+    "sparql_error:SyntaxError: error at 17:31: expected NOT": 1
+   },
+   "mean_lat_s": 3.3
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "n": 1000,
+ "sample": "tune pool (dev − held-out 1,258), first N questions",
+ "plans": "same frozen plans shared by both arms, zero LLM",
+ "contain_full": 0.881,
+ "contain_flat": 0.808,
+ "strict_full": 0.753,
+ "strict_flat": 0.704,
+ "first_full": 0.836,
+ "first_flat": 0.776,
+ "contain_delta_pp": 7.299999999999995,
+ "contain_ci_pp": [
+  5.687657252318845,
+  8.912342747681146
+ ],
+ "contain_full_only": 73,
+ "contain_flat_only": 0,
+ "contain_mcnemar_chi2": 71.01369863013699,
+ "strict_delta_pp": 4.900000000000004,
+ "strict_ci_pp": [
+  3.5620361798613582,
+  6.237963820138651
+ ],
+ "strict_full_only": 49,
+ "strict_flat_only": 0,
+ "strict_mcnemar_chi2": 47.02040816326531,
+ "first_delta_pp": 5.999999999999995,
+ "first_ci_pp": [
+  4.528041304927337,
+  7.471958695072652
+ ],
+ "first_full_only": 60,
+ "first_flat_only": 0,
+ "first_mcnemar_chi2": 58.016666666666666,
+ "mean_labels_full": 0.706,
+ "mean_labels_flat": 0.576,
+ "multi_label_share_full": 0.135,
+ "label_cap_hits_full": 5,
+ "per_type_strict": {
+  "bridge_comparison": {
+   "n": 225,
+   "strict_full": 0.9733333333333334,
+   "strict_flat": 0.9022222222222223
+  },
+  "comparison": {
+   "n": 213,
+   "strict_full": 0.9014084507042254,
+   "strict_flat": 0.9014084507042254
+  },
+  "compositional": {
+   "n": 425,
+   "strict_full": 0.5623529411764706,
+   "strict_flat": 0.5035294117647059
+  },
+  "inference": {
+   "n": 137,
+   "strict_full": 0.7518248175182481,
+   "strict_flat": 0.6934306569343066
+  }
+ }
+}

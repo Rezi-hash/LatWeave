@@ -1,0 +1,35 @@
+{
+ "experiment": "X4c K-prompt variants for SQL / program arms (81vi W1/Q1 robustness)",
+ "n": 400,
+ "arms": [
+  "sql",
+  "prog"
+ ],
+ "variants": [
+  "v2",
+  "v3"
+ ],
+ "wall_s": 1319.1,
+ "per_variant": {
+  "sql_v2": {
+   "protocol_em": 0.2775,
+   "official_em": 0.1675,
+   "ok": 145
+  },
+  "sql_v3": {
+   "protocol_em": 0.5725,
+   "official_em": 0.5175,
+   "ok": 301
+  },
+  "prog_v2": {
+   "protocol_em": 0.3625,
+   "official_em": 0.3425,
+   "ok": 397
+  },
+  "prog_v3": {
+   "protocol_em": 0.565,
+   "official_em": 0.55,
+   "ok": 399
+  }
+ }
+}
